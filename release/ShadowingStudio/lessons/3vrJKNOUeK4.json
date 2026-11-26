@@ -1,55 +1,461 @@
 {
   "videoId": "3vrJKNOUeK4",
   "title": "40 Minutes of Real English Listening Practice for B1-B2 | Improve Your English Just by Listening",
-  "level": "B1–B2",  "article": "In this long, friendly conversation, Alice and David explain why listening is one of the best ways to learn English. They compare adult learners to babies. Babies listen for months before they say a single word, and our brains can also learn the patterns and rhythm of English just by hearing it again and again. The goal, they say, is to sound natural, not perfect. Even native speakers make mistakes, so learners should not be afraid of them.\n\nThe hosts then share three listening tips. First, listen actively: instead of reading subtitles in your own language, use English subtitles or none at all. Second, listen to things you enjoy, because when you are bored, your brain switches off. Third, listen every day, even for five minutes. Consistency matters more than quantity, just like watering a plant.\n\nNext, they talk about daily life. Alice checks the news in the morning and then enjoys a slow coffee ritual, while David often skips breakfast. They describe their hobbies, from reading and cooking to thrillers that keep you on the edge of your seat, and they remember trips to Japan, Colombia and Peru, where people were warm and welcoming.\n\nThe middle of the video is full of useful language: casual phrases like \"Hang on a second\" and \"I'm just going to...\", polite work English such as \"I wanted to follow up on our meeting\" and \"I look forward to hearing from you\", words for feelings like grumpy and overwhelmed, and idioms such as \"hit the nail on the head\" and \"bite off more than you can chew.\"\n\nFinally, they discuss health and future goals. Eat everything in moderation, drink enough water, and set achievable goals. Above all, keep practising a little every day.",
+  "level": "B1–B2",
+  "article": "In this long, relaxed conversation, two hosts, Alice and David, help English learners practise listening at natural speed. They start with a simple idea: babies listen for months before they speak, and adults can learn the same way. When we hear English again and again, our brain slowly picks up its patterns and rhythm. The goal, they say, is not to sound perfect but to sound natural.\n\nNext, they share three listening tips. First, listen actively. Watching a film with subtitles in your own language means you are reading, not listening, so try English subtitles instead. Second, listen to things you enjoy, because when you are bored, \"your brain switches off.\" Third, listen every day, even for five minutes. Consistency, like watering a plant, keeps your English alive.\n\nThe hosts then chat about everyday life. Alice describes her morning coffee ritual and her love of reading, which teaches her new words through context. David admits he can't really cook, but he loves thrillers that keep him on the edge of his seat. They also teach useful phrases such as \"Hang on a second\" and \"Sorry, I didn't catch that.\"\n\nLater, they talk about travel, work emails and feelings. David found the people in Colombia warm and welcoming, while Alice remembers how she used to mix up \"make\" and \"do.\" For emails, they suggest phrases like \"I wanted to follow up on…\" and \"I look forward to hearing from you.\" They also explain idioms, for example \"bite off more than you can chew,\" and words for stress such as \"overwhelmed.\"\n\nFinally, they talk about health and goals. Eat everything in moderation, drink enough water, and set achievable goals. Above all, do not let the fear of mistakes stop you, because stopping is worse than any mistake.",
   "summary_zh": [
-    "Alice 和 David 說明為什麼「聽」是學英文最有效的方法之一：像嬰兒一樣，先大量聽，大腦就會抓到英文的節奏與規律。",
-    "目標是說得自然，不是完美；連母語人士都會犯錯，不必害怕。",
-    "三個聽力技巧：主動聽（改用英文字幕或不開字幕）、聽自己喜歡的內容、每天聽，持續比份量重要。",
-    "影片中段教了大量實用說法：日常口語、職場 email 用語、描述情緒的字，以及常見慣用語。",
-    "最後談健康與目標：凡事適度、多喝水、設定做得到的目標，每天練一點英文。"
+    "兩位主持人 Alice 和 David 用約 40 分鐘的自然對話，帶學習者練習真實語速的英文聽力。",
+    "他們提出三個聽力技巧：主動聆聽、聽自己喜歡的內容，以及每天聽，因為持之以恆比一次聽很多更重要。",
+    "對話涵蓋日常作息、興趣、旅行、職場 email、情緒表達與健康習慣，並穿插 on the edge of your seat、bite off more than you can chew 等實用慣用語。",
+    "他們強調不要怕犯錯：因為害怕而停止開口，比犯錯本身更糟糕，連母語人士也會犯錯。",
+    "最後提醒大家設定做得到的小目標，例如每天練習五分鐘英文。"
   ],
   "vocab": [
-    {"word": "switch off", "pos": "phr. v.", "kk": "[swɪtʃ ɔf]", "zh": "（注意力）關機；不再專心", "quote": "If you are bored, your brain switches off.", "time": 330.24, "example": "I always switch off when the meeting is too long."},
-    {"word": "ritual", "pos": "n.", "kk": "[ˋrɪtʃʊəl]", "zh": "（個人的）例行儀式、習慣做法", "quote": "Ah, the coffee ritual.", "time": 512.12, "example": "Reading before bed is my evening ritual."},
-    {"word": "comforting", "pos": "adj.", "kk": "[ˋkʌmfɚtɪŋ]", "zh": "令人感到安慰、溫暖的", "quote": "Soup in winter is so comforting.", "time": 638.76, "example": "It's comforting to know that you're not alone."},
-    {"word": "on the edge of your seat", "pos": "idiom", "kk": "[ɑn ði ɛdʒ əv jʊr sit]", "zh": "緊張刺激得坐不住；看得很入迷", "quote": "Yes, a thriller keeps you on the edge of your seat.", "time": 773.08, "example": "The last ten minutes of the game kept everyone on the edge of their seats."},
-    {"word": "hang on a second", "pos": "phr.", "kk": "[hæŋ ɑn ə ˋsɛkənd]", "zh": "等一下（口語）", "quote": "\"Hang on a second. I didn't catch that.\"", "time": 942.48, "example": "Hang on a second, let me find my keys."},
-    {"word": "welcoming", "pos": "adj.", "kk": "[ˋwɛlkəmɪŋ]", "zh": "熱情好客的；讓人感到賓至如歸的", "quote": "The people were so warm, so friendly, very welcoming.", "time": 1125.6, "example": "The hotel staff were very welcoming."},
-    {"word": "follow up on", "pos": "phr. v.", "kk": "[ˋfɑlo ʌp ɑn]", "zh": "追蹤；後續跟進（之前談過的事）", "quote": "I wanted to follow up on our meeting last week.", "time": 1449.04, "example": "I'm writing to follow up on my job application."},
-    {"word": "look forward to", "pos": "phr.", "kk": "[lʊk ˋfɔrwɚd tu]", "zh": "期待（後接名詞或 V-ing）", "quote": "Or, I look forward to hearing from you.", "time": 1457.44, "example": "I'm looking forward to seeing you next week."},
-    {"word": "grumpy", "pos": "adj.", "kk": "[ˋgrʌmpɪ]", "zh": "脾氣不好的；暴躁的", "quote": "Feeling negative or grumpy.", "time": 1555.4, "example": "He's always grumpy before his first cup of coffee."},
-    {"word": "overwhelmed", "pos": "adj.", "kk": "[͵ovɚˋhwɛlmd]", "zh": "不知所措的；被壓得喘不過氣的", "quote": "Or I'm overwhelmed. There is too much, too many things.", "time": 1624.0, "example": "I felt overwhelmed on my first day at the new job."},
-    {"word": "hit the nail on the head", "pos": "idiom", "kk": "[hɪt ðə nel ɑn ðə hɛd]", "zh": "一針見血；說得完全正確", "quote": "Oh, yes. You hit the nail on the head.", "time": 1720.32, "example": "You hit the nail on the head: we need more time, not more money."},
-    {"word": "bite off more than you can chew", "pos": "idiom", "kk": "[baɪt ɔf mor ðæn ju kæn tʃu]", "zh": "承擔超過自己能力的事；貪多嚼不爛", "quote": "Bite off more than you can chew.", "time": 1759.6, "example": "I bit off more than I could chew when I took three classes and a part-time job."},
-    {"word": "in moderation", "pos": "phr.", "kk": "[ɪn ͵mɑdəˋreʃən]", "zh": "適度地；不過量", "quote": "Everything in moderation.", "time": 1906.08, "example": "Coffee is fine if you drink it in moderation."},
-    {"word": "achievable", "pos": "adj.", "kk": "[əˋtʃivəbḷ]", "zh": "可達成的；做得到的", "quote": "Five dishes, that's achievable.", "time": 2023.4, "example": "Set small, achievable goals for each week."},
-    {"word": "consistency", "pos": "n.", "kk": "[kənˋsɪstənsɪ]", "zh": "持續性；一貫性（規律地做）", "quote": "Consistency matters more than quantity.", "time": 2051.68, "example": "Consistency is the key to learning a language."}
+    {
+      "word": "consistency",
+      "pos": "n.",
+      "kk": "[kənˋsɪstənsɪ]",
+      "zh": "一致性；持之以恆",
+      "quote": "Because consistency matters more than quantity.",
+      "time": 2048.76,
+      "example": "Consistency is the key to learning a language: a little practice every day really adds up."
+    },
+    {
+      "word": "switch off",
+      "pos": "phr. v.",
+      "kk": "[swɪtʃ ɔf]",
+      "zh": "（注意力）關機；不再專心",
+      "quote": "Yes, if you are bored, your brain switches off.",
+      "time": 330.24,
+      "example": "I tend to switch off when a lecture goes on for too long."
+    },
+    {
+      "word": "ritual",
+      "pos": "n.",
+      "kk": "[ˋrɪtʃʊəl]",
+      "zh": "（固定的）習慣、儀式",
+      "quote": "Yes, the coffee ritual.",
+      "time": 514.4,
+      "example": "Reading for twenty minutes before bed has become my nightly ritual."
+    },
+    {
+      "word": "comforting",
+      "pos": "adj.",
+      "kk": "[ˋkʌmfɚtɪŋ]",
+      "zh": "令人安心的；溫暖舒服的",
+      "quote": "Soup in winter is so comforting.",
+      "time": 638.76,
+      "example": "It was comforting to know that my friends were there to help me."
+    },
+    {
+      "word": "context",
+      "pos": "n.",
+      "kk": "[ˋkɑntɛkst]",
+      "zh": "上下文；情境",
+      "quote": "Yes, reading helps you learn new words naturally. You see the word in a sentence, you understand from the context.",
+      "time": 673.68,
+      "example": "If you don't know a word, try to guess its meaning from the context."
+    },
+    {
+      "word": "on the edge of your seat",
+      "pos": "idiom",
+      "kk": "[ɑn ðə ɛdʒ əv jʊr sit]",
+      "zh": "緊張刺激、目不轉睛",
+      "quote": "Yes, a thriller keeps you on the edge of your seat.",
+      "time": 773.08,
+      "example": "The last ten minutes of the game kept everyone on the edge of their seats."
+    },
+    {
+      "word": "catch",
+      "pos": "v.",
+      "kk": "[kætʃ]",
+      "zh": "聽清楚；聽懂",
+      "quote": "Yes, or if someone is talking too fast, \"Hang on a second. I didn't catch that.\"",
+      "time": 939.92,
+      "example": "Sorry, I didn't catch your name. Could you repeat it?"
+    },
+    {
+      "word": "welcoming",
+      "pos": "adj.",
+      "kk": "[ˋwɛlkəmɪŋ]",
+      "zh": "熱情好客的；讓人有賓至如歸感覺的",
+      "quote": "Amazing. The people were so warm, so friendly, very welcoming.",
+      "time": 1125.6,
+      "example": "The staff at the hotel were very welcoming, so we felt at home right away."
+    },
+    {
+      "word": "mix up",
+      "pos": "phr. v.",
+      "kk": "[mɪks ʌp]",
+      "zh": "搞混；混淆",
+      "quote": "Yes. I used to mix up make and do all the time.",
+      "time": 1252.92,
+      "example": "Many learners mix up \"affect\" and \"effect\" because they sound similar."
+    },
+    {
+      "word": "follow up on",
+      "pos": "phr. v.",
+      "kk": "[ˋfɑlo ʌp ɑn]",
+      "zh": "追蹤；進一步跟進（某事）",
+      "quote": "Yes, I wanted to follow up on our meeting last week.",
+      "time": 1449.04,
+      "example": "I'm writing to follow up on the email I sent you on Monday."
+    },
+    {
+      "word": "look forward to",
+      "pos": "phr. v.",
+      "kk": "[lʊk ˋfɔrwɚd tu]",
+      "zh": "期待（後接名詞或 V-ing）",
+      "quote": "Or, I look forward to hearing from you.",
+      "time": 1457.44,
+      "example": "I'm really looking forward to visiting my grandparents this summer."
+    },
+    {
+      "word": "overwhelmed",
+      "pos": "adj.",
+      "kk": "[͵ovɚˋhwɛlmd]",
+      "zh": "（事情太多而）不知所措的；負荷不了的",
+      "quote": "Or I'm overwhelmed. There is too much, too many things.",
+      "time": 1624.0,
+      "example": "She felt overwhelmed by all the work she had to finish before Friday."
+    },
+    {
+      "word": "bite off more than you can chew",
+      "pos": "idiom",
+      "kk": "[baɪt ɔf mor ðən ju kæn tʃu]",
+      "zh": "貪多嚼不爛；承擔超出能力的事",
+      "quote": "Bite off more than you can chew.",
+      "time": 1759.6,
+      "example": "Don't bite off more than you can chew. Take on one new project at a time."
+    },
+    {
+      "word": "in moderation",
+      "pos": "phr.",
+      "kk": "[ɪn ͵mɑdəˋreʃən]",
+      "zh": "適度地；不過量",
+      "quote": "Everything in moderation.",
+      "time": 1906.08,
+      "example": "Coffee is fine if you drink it in moderation."
+    },
+    {
+      "word": "achievable",
+      "pos": "adj.",
+      "kk": "[əˋtʃivəbḷ]",
+      "zh": "可達成的；做得到的",
+      "quote": "Five dishes, that's achievable.",
+      "time": 2023.4,
+      "example": "Set small, achievable goals, and you will stay motivated."
+    }
   ],
   "shadowing": [
-    {"text": "Yes, a thriller keeps you on the edge of your seat.", "start": 773.08, "end": 776.08},
-    {"text": "Yes, or if someone is talking too fast, \"Hang on a second. I didn't catch that.\"", "start": 939.92, "end": 944.2},
-    {"text": "The stopping is worse than the mistake.", "start": 1234.32, "end": 1236.96},
-    {"text": "Yes, I wanted to follow up on our meeting last week.", "start": 1449.04, "end": 1452.36},
-    {"text": "Consistency matters more than quantity.", "start": 2051.68, "end": 2054.4}
+    {
+      "text": "Yes, if you are bored, your brain switches off.",
+      "start": 330.24,
+      "end": 333.56
+    },
+    {
+      "text": "Soup in winter is so comforting.",
+      "start": 638.76,
+      "end": 641.0
+    },
+    {
+      "text": "Yes, a thriller keeps you on the edge of your seat.",
+      "start": 773.08,
+      "end": 776.08
+    },
+    {
+      "text": "So, if someone speaks too fast, you can say, \"Sorry, I didn't catch that. Could you say that again?\"",
+      "start": 954.08,
+      "end": 958.76
+    },
+    {
+      "text": "Amazing. The people were so warm, so friendly, very welcoming.",
+      "start": 1125.6,
+      "end": 1130.68
+    },
+    {
+      "text": "Yes. I used to mix up make and do all the time.",
+      "start": 1252.92,
+      "end": 1256.24
+    },
+    {
+      "text": "Yes, I wanted to follow up on our meeting last week.",
+      "start": 1449.04,
+      "end": 1452.36
+    },
+    {
+      "text": "Or, I look forward to hearing from you.",
+      "start": 1457.44,
+      "end": 1459.88
+    },
+    {
+      "text": "He bit off more than he could chew. He took on too much.",
+      "start": 1779.12,
+      "end": 1782.44
+    },
+    {
+      "text": "Because consistency matters more than quantity.",
+      "start": 2048.76,
+      "end": 2051.679
+    }
   ],
   "mcq": [
-    {"word": "grumpy", "q": "I'm in a bad mood. Feeling negative or grumpy. 句中的 grumpy 最接近哪個意思？", "options": ["很興奮的", "很想睡的", "脾氣不好、有點煩躁的", "很害羞的"], "answer": 2, "explain": "影片 [26:01] 解釋 grumpy = a little bit angry, irritated, like you don't want to talk to anyone。不是「想睡」，雖然早上常常又累又 grumpy。"},
-    {"word": "overwhelmed", "q": "I have a hundred things to do and don't know where to start. I'm ______. 最適合填哪個字？", "options": ["overwhelmed", "welcoming", "achievable", "comforting"], "answer": 0, "explain": "overwhelmed = 事情太多、承受不了、不知所措（影片 [27:04]）。welcoming 形容人或地方熱情好客；achievable 形容目標做得到；comforting 是令人安慰的。"},
-    {"word": "hit the nail on the head", "q": "朋友說：「我覺得問題是我們練習不夠。」你回：You hit the nail on the head. 這是什麼意思？", "options": ["你太用力了", "你把事情搞砸了", "你在開玩笑吧", "你說得完全正確"], "answer": 3, "explain": "hit the nail on the head 原意是「釘子正好打在頭上」，比喻說話一針見血、完全說中。影片 [28:44]：you said exactly the right thing。"},
-    {"word": "bite off more than you can chew", "q": "He agreed to work three jobs at the same time. He bit off more than he could chew. 意思是？", "options": ["他吃太多了", "他承擔了超過自己能力的事", "他很會賺錢", "他很快就放棄了"], "answer": 1, "explain": "字面是「咬下一口太大、嚼不動」，比喻接下超出能力範圍的工作或責任。影片 [29:30]：you take on more than you can handle。"},
-    {"word": "welcoming", "q": "The people were so warm, so friendly, very welcoming. 句中的 welcoming 指的是？", "options": ["正在歡迎儀式中的", "很有禮貌但冷淡的", "熱情好客、讓人有回家的感覺", "很愛熱鬧的"], "answer": 2, "explain": "影片 [18:55]：welcoming = they make you feel at home. They are happy you are there. 形容人或地方讓你感覺受歡迎。"}
+    {
+      "word": "consistency",
+      "q": "\"Consistency matters more than quantity.\" 句中的 consistency 最接近哪個意思？",
+      "options": [
+        "數量很多",
+        "持之以恆、規律地做",
+        "速度很快",
+        "做得很完美"
+      ],
+      "answer": 1,
+      "explain": "影片 [34:08] 說 consistency matters more than quantity，並解釋 consistency means doing it regularly。重點是「規律、持續」，不是「量多」（quantity）。"
+    },
+    {
+      "word": "switch off",
+      "q": "\"If you are bored, your brain switches off.\" switch off 在這裡是什麼意思？",
+      "options": [
+        "大腦變得更活躍",
+        "大腦開始記憶",
+        "大腦不再專心、像關掉一樣",
+        "大腦感到疼痛"
+      ],
+      "answer": 2,
+      "explain": "影片 [5:30] 提到無聊時大腦會 switch off，接著還比喻成 like a light switch。這裡指注意力「關機」，不是真的關掉電源。"
+    },
+    {
+      "word": "ritual",
+      "q": "Alice 說 \"the coffee ritual\"，ritual 指的是？",
+      "options": [
+        "一種昂貴的咖啡",
+        "以特別方式固定做的習慣",
+        "一家咖啡店的名字",
+        "一種宗教節日"
+      ],
+      "answer": 1,
+      "explain": "影片 [8:34] 解釋 ritual = something you do regularly in a special way。日常語境中多指「固定習慣、儀式感」，不一定跟宗教有關。"
+    },
+    {
+      "word": "comforting",
+      "q": "\"Soup in winter is so comforting.\" comforting 最接近？",
+      "options": [
+        "讓人感到溫暖安心的",
+        "讓人很睏的",
+        "很貴的",
+        "很辣的"
+      ],
+      "answer": 0,
+      "explain": "影片 [10:38] 說冬天的湯 so comforting，接著解釋 it makes you feel warm and happy inside。comforting 是「令人安心、溫暖」，與口味或價格無關。"
+    },
+    {
+      "word": "context",
+      "q": "看到不懂的字時，影片建議 \"understand from the context\"。context 是指？",
+      "options": [
+        "字典",
+        "文法規則",
+        "單字周圍的上下文與情境",
+        "單字的發音"
+      ],
+      "answer": 2,
+      "explain": "影片 [11:13] 說閱讀時 you understand from the context，後面解釋 context 是 the other words around a new word that help you understand it。重點是「不一定要查字典」。"
+    },
+    {
+      "word": "on the edge of your seat",
+      "q": "\"A thriller keeps you on the edge of your seat.\" 這句的意思是？",
+      "options": [
+        "電影很無聊，讓人想離開",
+        "戲院座位不舒服",
+        "電影太長，讓人坐不住",
+        "電影很緊張刺激，讓人目不轉睛"
+      ],
+      "answer": 3,
+      "explain": "影片 [12:53] 提到驚悚片 keeps you on the edge of your seat，意思是 very excited, very tense, you can't stop watching。不是字面上「坐在椅子邊緣」或座位不舒服。"
+    },
+    {
+      "word": "catch",
+      "q": "\"Hang on a second. I didn't catch that.\" 這裡的 catch 是什麼意思？",
+      "options": [
+        "接住（東西）",
+        "聽清楚、聽懂",
+        "抓到（人）",
+        "趕上（車）"
+      ],
+      "answer": 1,
+      "explain": "影片 [15:39] 說 I didn't catch that，之後解釋 catch here doesn't mean physically catch，而是 I didn't understand / didn't hear properly。不是「接住」或「趕上」。"
+    },
+    {
+      "word": "welcoming",
+      "q": "David 形容哥倫比亞人 \"very welcoming\"，意思是？",
+      "options": [
+        "很安靜的",
+        "很有錢的",
+        "熱情好客、讓人有家的感覺",
+        "很嚴格的"
+      ],
+      "answer": 2,
+      "explain": "影片 [18:45] David 說當地人 so warm, so friendly, very welcoming，之後解釋 it means they make you feel at home。"
+    },
+    {
+      "word": "mix up",
+      "q": "\"I used to mix up make and do.\" mix up 是什麼意思？",
+      "options": [
+        "把兩者搞混",
+        "把兩者攪拌在一起",
+        "把兩者都背起來",
+        "把兩者翻譯出來"
+      ],
+      "answer": 0,
+      "explain": "影片 [20:52] 說以前常 mix up make and do，也就是把兩個字搞混。這裡不是「攪拌」的字面意思。"
+    },
+    {
+      "word": "look forward to",
+      "q": "\"I look forward to hearing from you.\" 這句在 email 中表達什麼？",
+      "options": [
+        "我不想再收到你的信",
+        "我期待收到你的回覆",
+        "我已經聽到你的消息了",
+        "我會打電話給你"
+      ],
+      "answer": 1,
+      "explain": "影片 [24:17] 提到 email 結尾可以寫 I look forward to hearing from you，解釋為 I am waiting for your reply。注意 to 是介系詞，後面接 V-ing（hearing）。"
+    }
   ],
   "cloze": [
-    {"sentence": "Yes, if you are bored, your brain switches ______.", "answer": "off", "hint": "o…（關掉；switch ___ = 不再專心）", "explain": "switch off = 注意力關機、不再專心。影片 [5:30]。"},
-    {"sentence": "After checking the news, I make a nice slow cup of coffee. It's my coffee ______.", "answer": "ritual", "hint": "r…（例行儀式）", "explain": "ritual = something you do regularly in a special way。影片 [8:32]。"},
-    {"sentence": "I wanted to ______ up on our meeting last week.", "answer": "follow", "hint": "f…（追蹤、跟進）", "explain": "follow up on sth = 針對之前談過的事情再確認、跟進，是常見的職場 email 用語。影片 [24:09]。"},
-    {"sentence": "You can eat a cookie, just not 10 cookies. Everything in ______.", "answer": "moderation", "hint": "m…（適度）", "explain": "everything in moderation = 凡事適度、不過量。影片 [31:46]。"},
-    {"sentence": "______ matters more than quantity.", "answer": "Consistency", "hint": "C…（持續性）", "explain": "Consistency = 規律地持續做；quantity = 份量多少。每天練一點，比一天練很久然後停一週更有效。影片 [34:11]。"}
+    {
+      "sentence": "A thriller keeps you on the ______ of your seat.",
+      "answer": "edge",
+      "hint": "e…（邊緣；on the ___ of your seat = 緊張刺激）",
+      "explain": "on the edge of your seat 表示緊張刺激、目不轉睛。影片 [12:53]。"
+    },
+    {
+      "sentence": "Sorry, I didn't ______ that. Could you say that again?",
+      "answer": "catch",
+      "hint": "c…（聽清楚）",
+      "explain": "catch 在這裡是「聽清楚、聽懂」，不是接住。影片 [15:39]。"
+    },
+    {
+      "sentence": "I used to ______ up make and do all the time.",
+      "answer": "mix",
+      "hint": "m…（搞混；___ up）",
+      "explain": "mix up = 把兩樣東西搞混。影片 [20:52]。"
+    },
+    {
+      "sentence": "I wanted to follow ______ on our meeting last week.",
+      "answer": "up",
+      "hint": "u…（follow ___ on = 跟進）",
+      "explain": "follow up on 是工作 email 常用語，表示針對之前談過的事再跟進。影片 [24:09]。"
+    },
+    {
+      "sentence": "I look forward to ______ from you.",
+      "answer": "hearing",
+      "hint": "h…（收到消息；注意形式）",
+      "explain": "look forward to 的 to 是介系詞，後面要接 V-ing，所以是 hearing，不是 hear。影片 [24:17]。"
+    },
+    {
+      "sentence": "When you have a hundred things to do, you may feel ______.",
+      "answer": "overwhelmed",
+      "hint": "o…（不知所措的）",
+      "explain": "overwhelmed 指事情太多、負荷不了。影片 [27:04]。"
+    },
+    {
+      "sentence": "You can eat cookies, but only in ______.",
+      "answer": "moderation",
+      "hint": "m…（適度）",
+      "explain": "in moderation = 適度、不過量，影片中說 Everything in moderation。影片 [31:46]。"
+    },
+    {
+      "sentence": "Learning five new recipes this year is a realistic and ______ goal.",
+      "answer": "achievable",
+      "hint": "a…（做得到的）",
+      "explain": "achievable = possible to do, not too hard, realistic。影片 [33:43]。"
+    },
+    {
+      "sentence": "If you don't know a word, try to understand it from the ______.",
+      "answer": "context",
+      "hint": "c…（上下文）",
+      "explain": "context 是生字周圍幫助你理解的其他字詞，也就是上下文。影片 [11:13]。"
+    },
+    {
+      "sentence": "Making coffee and sitting by the window is my morning ______.",
+      "answer": "ritual",
+      "hint": "r…（固定習慣、儀式）",
+      "explain": "ritual 指以特別方式固定做的事，例如影片中的 the coffee ritual。影片 [8:34]。"
+    }
   ],
   "translate": [
-    {"zh": "等一下，你講太快了，我沒聽清楚。", "reference": "Hang on a second. You're talking too fast, and I didn't catch that.", "keywords": ["hang on a second"]},
-    {"zh": "這週工作太多了，我覺得有點不知所措。", "reference": "I have too much work this week, and I feel a little overwhelmed.", "keywords": ["overwhelmed"]},
-    {"zh": "我想跟進一下上週的會議，期待收到你的回覆。", "reference": "I wanted to follow up on our meeting last week. I look forward to hearing from you.", "keywords": ["follow up on", "look forward to hearing"]}
+    {
+      "zh": "如果內容很無聊，我的大腦就會不再專心。",
+      "reference": "If something is boring, my brain just switches off.",
+      "keywords": [
+        "switch off"
+      ]
+    },
+    {
+      "zh": "每天學一點英文比一週學一次更好，持之以恆最重要。",
+      "reference": "Learning a little English every day is better than studying once a week. Consistency matters most.",
+      "keywords": [
+        "consistency"
+      ]
+    },
+    {
+      "zh": "睡前看書已經成為我每晚的固定儀式。",
+      "reference": "Reading before bed has become my nightly ritual.",
+      "keywords": [
+        "ritual"
+      ]
+    },
+    {
+      "zh": "下雨天喝一碗熱湯真的很讓人感到溫暖安心。",
+      "reference": "A bowl of hot soup on a rainy day is really comforting.",
+      "keywords": [
+        "comforting"
+      ]
+    },
+    {
+      "zh": "那場球賽讓我緊張到目不轉睛。",
+      "reference": "That football match kept me on the edge of my seat.",
+      "keywords": [
+        "on the edge of your seat"
+      ]
+    },
+    {
+      "zh": "不好意思，我沒聽清楚，你可以再說一次嗎？",
+      "reference": "Sorry, I didn't catch that. Could you say that again?",
+      "keywords": [
+        "catch"
+      ]
+    },
+    {
+      "zh": "我常把這兩個單字搞混，因為它們看起來很像。",
+      "reference": "I often mix up these two words because they look very similar.",
+      "keywords": [
+        "mix up"
+      ]
+    },
+    {
+      "zh": "我寫信是想跟進上週的會議，期待收到您的回覆。",
+      "reference": "I'm writing to follow up on last week's meeting. I look forward to hearing from you.",
+      "keywords": [
+        "follow up on",
+        "look forward to"
+      ]
+    },
+    {
+      "zh": "他同時接了三份工作，真是貪多嚼不爛，現在覺得快要負荷不了。",
+      "reference": "He took three jobs at the same time. He bit off more than he could chew, and now he feels overwhelmed.",
+      "keywords": [
+        "bite off more than you can chew",
+        "overwhelmed"
+      ]
+    },
+    {
+      "zh": "每天練習五分鐘是做得到的目標；另外，吃甜食要適量。",
+      "reference": "Practising for five minutes a day is an achievable goal. Also, eat sweets in moderation.",
+      "keywords": [
+        "achievable",
+        "in moderation"
+      ]
+    }
   ]
 }
