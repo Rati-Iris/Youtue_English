@@ -1,0 +1,461 @@
+{
+  "videoId": "tctCZ-bjdFU",
+  "title": "藥局買藥英文 (English at the Pharmacy)",
+  "level": "B1–B2",
+  "article": "This video follows four short conversations at a pharmacy. In each one, a traveler explains a health problem, and the pharmacist asks questions before suggesting a product.\n\nIn the first conversation, a woman thinks she is getting a cold. She has a sore throat, a runny nose and feels a little tired, but no fever. The pharmacist says it sounds like a mild cold and recommends a non-drowsy cold medicine, which is better for daytime because she still has plans. She also buys lozenges to soothe her dry throat, and the pharmacist tells her to drink plenty of water and avoid fried or spicy food.\n\nIn the second conversation, a visitor has an upset stomach and diarrhea after trying local food. She feels a little nauseous but can keep water down. The pharmacist gives her medicine, suggests light meals like toast, rice or plain soup, and recommends electrolyte powder. If things get worse, there is a walk-in clinic nearby.\n\nThe third customer has seasonal allergies. She keeps sneezing and her eyes are itchy because the pollen count is high. Since she has to drive later, she needs something non-drowsy, so she buys allergy tablets and eye drops.\n\nIn the last conversation, a traveler has a blister from walking all day. She chooses waterproof bandages and antiseptic wipes. She also asks for motion sickness medicine for a long bus ride, which may make her sleepy, and some pain reliever just in case.\n\nA useful pattern appears again and again: describe your symptoms, answer the pharmacist's questions, and remember that if your symptoms get worse, you should see a doctor.",
+  "summary_zh": [
+    "影片由四段藥局對話組成：感冒、腸胃不適、季節性過敏、走路磨出水泡與暈車。",
+    "每段都是先描述症狀（What symptoms do you have?），藥師再詢問細節並推薦藥品。",
+    "需要白天活動或開車時，可以要求 non-drowsy（不嗜睡）的藥。",
+    "藥師常提醒：照標籤說明服用、多喝水、避免油炸辛辣食物。",
+    "若發燒或症狀惡化，應該去看醫生，附近也可能有免預約的 walk-in clinic。"
+  ],
+  "vocab": [
+    {
+      "word": "symptom",
+      "pos": "n.",
+      "kk": "[ˋsɪmptəm]",
+      "zh": "症狀",
+      "quote": "I see. What symptoms do you have?",
+      "time": 12.2,
+      "example": "Fever and a cough are common symptoms of the flu."
+    },
+    {
+      "word": "sore throat",
+      "pos": "n. phr.",
+      "kk": "[sor θrot]",
+      "zh": "喉嚨痛",
+      "quote": "I have a sore throat and a runny nose.",
+      "time": 15.42,
+      "example": "I've had a sore throat since yesterday, so I'm drinking lots of tea."
+    },
+    {
+      "word": "runny nose",
+      "pos": "n. phr.",
+      "kk": "[ˋrʌnɪ noz]",
+      "zh": "流鼻水",
+      "quote": "I have a sore throat and a runny nose.",
+      "time": 15.42,
+      "example": "Cold weather always gives me a runny nose."
+    },
+    {
+      "word": "mild",
+      "pos": "adj.",
+      "kk": "[maɪld]",
+      "zh": "輕微的；溫和的",
+      "quote": "It sounds like a mild cold.",
+      "time": 26.18,
+      "example": "It's only a mild headache, so I don't need to see a doctor."
+    },
+    {
+      "word": "non-drowsy",
+      "pos": "adj.",
+      "kk": "[nɑnˋdraʊzɪ]",
+      "zh": "不會引起嗜睡的",
+      "quote": "This one is non-drowsy.",
+      "time": 45.96,
+      "example": "I have to work this afternoon, so I need a non-drowsy medicine."
+    },
+    {
+      "word": "lozenge",
+      "pos": "n.",
+      "kk": "[ˋlɑzɪndʒ]",
+      "zh": "喉糖；含片",
+      "quote": "Can I take lozenges too?",
+      "time": 60.2,
+      "example": "She always keeps a few lozenges in her bag in winter."
+    },
+    {
+      "word": "soothe",
+      "pos": "v.",
+      "kk": "[suð]",
+      "zh": "舒緩；減輕（疼痛、不適）",
+      "quote": "Lozenges can help soothe your throat.",
+      "time": 68.56,
+      "example": "Warm honey water can soothe a sore throat."
+    },
+    {
+      "word": "nauseous",
+      "pos": "adj.",
+      "kk": "[ˋnɔʃɪəs]",
+      "zh": "想吐的；噁心的",
+      "quote": "Do you feel nauseous?",
+      "time": 133.94,
+      "example": "Reading in the car makes me feel nauseous."
+    },
+    {
+      "word": "keep (something) down",
+      "pos": "phr. v.",
+      "kk": "[kip ˋsʌmθɪŋ daʊn]",
+      "zh": "（吃喝的東西）吃得下、不吐出來",
+      "quote": "Can you keep water down?",
+      "time": 141.04,
+      "example": "He was so sick that he couldn't keep any food down."
+    },
+    {
+      "word": "walk-in clinic",
+      "pos": "n. phr.",
+      "kk": "[ˋwɔkˌɪn ˋklɪnɪk]",
+      "zh": "免預約診所",
+      "quote": "There's a walk-in clinic nearby.",
+      "time": 193.66,
+      "example": "If you can't get an appointment, try the walk-in clinic downtown."
+    },
+    {
+      "word": "itchy",
+      "pos": "adj.",
+      "kk": "[ˋɪtʃɪ]",
+      "zh": "癢的",
+      "quote": "And my eyes are really itchy.",
+      "time": 218.02,
+      "example": "This sweater makes my skin itchy."
+    },
+    {
+      "word": "ring up",
+      "pos": "phr. v.",
+      "kk": "[rɪŋ ʌp]",
+      "zh": "（收銀）結帳、刷入收銀機",
+      "quote": "No problem. Let me ring these up for you.",
+      "time": 267.34,
+      "example": "The cashier rang up my groceries and gave me a receipt."
+    },
+    {
+      "word": "blister",
+      "pos": "n.",
+      "kk": "[ˋblɪstɚ]",
+      "zh": "水泡",
+      "quote": "My shoes gave me a blister.",
+      "time": 281.06,
+      "example": "New hiking boots often give people blisters."
+    },
+    {
+      "word": "motion sickness",
+      "pos": "n. phr.",
+      "kk": "[ˋmoʃən ˋsɪknɪs]",
+      "zh": "暈車；暈船；暈機",
+      "quote": "Do you have anything for motion sickness?",
+      "time": 327.9,
+      "example": "I always sit at the front of the bus because of my motion sickness."
+    },
+    {
+      "word": "just in case",
+      "pos": "idiom",
+      "kk": "[dʒʌst ɪn kes]",
+      "zh": "以防萬一",
+      "quote": "I also want some pain reliever, just in case.",
+      "time": 345.58,
+      "example": "Take an umbrella just in case it rains."
+    }
+  ],
+  "shadowing": [
+    {
+      "text": "I have a sore throat and a runny nose.",
+      "start": 15.42,
+      "end": 19.24
+    },
+    {
+      "text": "Lozenges can help soothe your throat.",
+      "start": 68.56,
+      "end": 71.42
+    },
+    {
+      "text": "There's a walk-in clinic nearby.",
+      "start": 193.66,
+      "end": 196.58
+    },
+    {
+      "text": "Do you have anything for motion sickness?",
+      "start": 327.9,
+      "end": 331.66
+    },
+    {
+      "text": "I also want some pain reliever, just in case.",
+      "start": 345.58,
+      "end": 349.84
+    },
+    {
+      "text": "It sounds like a mild cold.",
+      "start": 26.18,
+      "end": 28.94
+    },
+    {
+      "text": "This one is non-drowsy. So it's better for daytime.",
+      "start": 45.96,
+      "end": 50.96
+    },
+    {
+      "text": "Do you feel nauseous? A little, but I'm not vomiting.",
+      "start": 133.94,
+      "end": 141.04
+    },
+    {
+      "text": "My shoes gave me a blister. I've been walking all day.",
+      "start": 281.06,
+      "end": 287.72
+    },
+    {
+      "text": "No problem. Let me ring these up for you.",
+      "start": 267.34,
+      "end": 272.16
+    }
+  ],
+  "mcq": [
+    {
+      "word": "non-drowsy",
+      "q": "\"This one is non-drowsy. So it's better for daytime.\" 這裡的 non-drowsy 是什麼意思？",
+      "options": [
+        "不含糖的",
+        "不會讓人想睡的",
+        "不需要處方的",
+        "藥效很快的"
+      ],
+      "answer": 1,
+      "explain": "drowsy = 昏昏欲睡，non- 表示「不」。藥師說它比較適合白天吃，正是因為吃了不會想睡。"
+    },
+    {
+      "word": "soothe",
+      "q": "\"Lozenges can help soothe your throat.\" soothe 最接近哪個意思？",
+      "options": [
+        "清潔",
+        "檢查",
+        "舒緩",
+        "治癒"
+      ],
+      "answer": 2,
+      "explain": "soothe 是減輕不適、讓人舒服一點，不是「治癒」（cure）。喉糖只能舒緩喉嚨乾痛。"
+    },
+    {
+      "word": "nauseous",
+      "q": "\"Do you feel nauseous?\" \"A little, but I'm not vomiting.\" nauseous 是什麼意思？",
+      "options": [
+        "想吐的",
+        "頭暈的",
+        "發燒的",
+        "很餓的"
+      ],
+      "answer": 0,
+      "explain": "nauseous = 噁心想吐。下一句回答 I'm not vomiting（沒有吐），可以看出是在問想不想吐。頭暈是 dizzy。"
+    },
+    {
+      "word": "ring up",
+      "q": "\"Let me ring these up for you.\" 藥師要做什麼？",
+      "options": [
+        "打電話給醫生",
+        "幫你結帳",
+        "幫你包裝",
+        "幫你叫車"
+      ],
+      "answer": 1,
+      "explain": "ring up 在商店裡是「把商品刷進收銀機結帳」。雖然 ring 有打電話的意思，但這裡受詞是商品 these，所以是結帳。"
+    },
+    {
+      "word": "blister",
+      "q": "\"My shoes gave me a blister. I've been walking all day.\" blister 是什麼？",
+      "options": [
+        "扭傷",
+        "瘀青",
+        "水泡",
+        "割傷"
+      ],
+      "answer": 2,
+      "explain": "鞋子磨腳、走一整天後會起水泡（blister）。扭傷是 sprain，瘀青是 bruise，割傷是 cut。"
+    },
+    {
+      "word": "symptom",
+      "q": "\"What symptoms do you have?\" \"I have a sore throat and a runny nose.\" symptom 是什麼意思？",
+      "options": [
+        "藥物",
+        "處方",
+        "副作用",
+        "症狀"
+      ],
+      "answer": 3,
+      "explain": "symptom = 症狀，回答列出的喉嚨痛、流鼻水都是症狀。藥物是 medicine，處方是 prescription，副作用是 side effect。"
+    },
+    {
+      "word": "mild",
+      "q": "\"It sounds like a mild cold.\" mild 在這裡的意思是？",
+      "options": [
+        "輕微的",
+        "傳染性的",
+        "嚴重的",
+        "慢性的"
+      ],
+      "answer": 0,
+      "explain": "mild = 輕微的。她沒有發燒，只有喉嚨痛、流鼻水，所以藥師判斷是輕微感冒。嚴重的是 severe，傳染性的是 contagious。"
+    },
+    {
+      "word": "lozenge",
+      "q": "\"Can I take lozenges too? My throat feels really dry.\" lozenge 是什麼？",
+      "options": [
+        "眼藥水",
+        "止痛藥",
+        "喉糖、含片",
+        "電解質粉"
+      ],
+      "answer": 2,
+      "explain": "lozenge 是含在嘴裡慢慢溶化的喉糖，用來舒緩喉嚨乾痛。眼藥水是 eye drops，止痛藥是 pain reliever。"
+    },
+    {
+      "word": "walk-in clinic",
+      "q": "\"There's a walk-in clinic nearby.\" walk-in clinic 是哪一種診所？",
+      "options": [
+        "只能走路去的診所",
+        "不用預約就能看診的診所",
+        "24 小時營業的急診室",
+        "只看外傷的診所"
+      ],
+      "answer": 1,
+      "explain": "walk-in 指「直接走進來、不用預約」。不是字面上的「走路去」，也不等於急診室（emergency room）。"
+    },
+    {
+      "word": "keep (something) down",
+      "q": "\"Can you keep water down?\" \"Yes, I can.\" 藥師在問什麼？",
+      "options": [
+        "你有沒有在減少喝水",
+        "你能不能把水放低",
+        "你喝水會不會嗆到",
+        "你喝水會不會吐出來"
+      ],
+      "answer": 3,
+      "explain": "keep something down = 吃喝的東西留在胃裡、不吐出來。腸胃不適時，藥師會用這句確認患者有沒有脫水的風險。"
+    }
+  ],
+  "cloze": [
+    {
+      "sentence": "It sounds like a ______ cold.",
+      "answer": "mild",
+      "hint": "m…（輕微的）",
+      "explain": "mild cold = 輕微感冒，對應症狀只有喉嚨痛、流鼻水、沒發燒。"
+    },
+    {
+      "sentence": "Can you keep water ______?",
+      "answer": "down",
+      "hint": "d…（吃得下、不吐出來）",
+      "explain": "keep something down = 吃喝的東西留在胃裡、不吐出來。"
+    },
+    {
+      "sentence": "There's a ______ clinic nearby.",
+      "answer": "walk-in",
+      "hint": "w…（免預約的）",
+      "explain": "walk-in clinic = 不用預約、直接走進去就能看診的診所。"
+    },
+    {
+      "sentence": "And my eyes are really ______.",
+      "answer": "itchy",
+      "hint": "i…（癢的）",
+      "explain": "itchy = 癢的。花粉過敏常見症狀是打噴嚏和眼睛癢。"
+    },
+    {
+      "sentence": "I also want some pain reliever, just in ______.",
+      "answer": "case",
+      "hint": "c…（以防萬一）",
+      "explain": "just in case = 以防萬一，固定用法，不能說 just in time（剛好及時）。"
+    },
+    {
+      "sentence": "Oh no. What ______ do you have?",
+      "answer": "symptoms",
+      "hint": "s…（症狀）",
+      "explain": "symptom 是可數名詞，問「哪些症狀」要用複數 symptoms。"
+    },
+    {
+      "sentence": "Since she has to drive later, she needs something ______.",
+      "answer": "non-drowsy",
+      "hint": "n…（不嗜睡的）",
+      "explain": "要開車就不能吃會想睡的藥，所以要 non-drowsy 的藥。"
+    },
+    {
+      "sentence": "Lozenges can help ______ your throat.",
+      "answer": "soothe",
+      "hint": "s…（舒緩）",
+      "explain": "soothe = 舒緩不適。help 後面接原形動詞，所以是 soothe，不是 soothes 或 soothing。"
+    },
+    {
+      "sentence": "She feels a little ______ but can keep water down.",
+      "answer": "nauseous",
+      "hint": "n…（想吐的）",
+      "explain": "feel nauseous = 覺得噁心想吐。feel 後面接形容詞，所以是 nauseous，不是名詞 nausea。"
+    },
+    {
+      "sentence": "No wonder you got a ______.",
+      "answer": "blister",
+      "hint": "b…（水泡）",
+      "explain": "走了一整天路，難怪會磨出水泡（blister）。前面有冠詞 a，所以用單數。"
+    }
+  ],
+  "translate": [
+    {
+      "zh": "我喉嚨痛，而且一直流鼻水。",
+      "reference": "I have a sore throat and a runny nose.",
+      "keywords": [
+        "sore throat",
+        "runny nose"
+      ]
+    },
+    {
+      "zh": "我等一下要開車，所以需要不會嗜睡的藥。",
+      "reference": "I need to drive later, so I need something non-drowsy.",
+      "keywords": [
+        "non-drowsy"
+      ]
+    },
+    {
+      "zh": "我很容易暈車，所以會多帶一些藥以防萬一。",
+      "reference": "I get motion sickness easily, so I'll bring some extra medicine just in case.",
+      "keywords": [
+        "motion sickness",
+        "just in case"
+      ]
+    },
+    {
+      "zh": "你有哪些症狀？有發燒嗎？",
+      "reference": "What symptoms do you have? Do you have a fever?",
+      "keywords": [
+        "symptom"
+      ]
+    },
+    {
+      "zh": "醫生說這只是輕微的過敏，不用擔心。",
+      "reference": "The doctor said it's just a mild allergy, so there's nothing to worry about.",
+      "keywords": [
+        "mild"
+      ]
+    },
+    {
+      "zh": "熱茶可以舒緩你的喉嚨痛。",
+      "reference": "Hot tea can help soothe your sore throat.",
+      "keywords": [
+        "soothe",
+        "sore throat"
+      ]
+    },
+    {
+      "zh": "我坐船時常常覺得想吐。",
+      "reference": "I often feel nauseous when I take a boat.",
+      "keywords": [
+        "nauseous"
+      ]
+    },
+    {
+      "zh": "他病得很重，連水都喝不下去。",
+      "reference": "He was so sick that he couldn't even keep water down.",
+      "keywords": [
+        "keep (something) down"
+      ]
+    },
+    {
+      "zh": "如果你今天約不到醫生，可以去免預約診所。",
+      "reference": "If you can't get a doctor's appointment today, you can go to a walk-in clinic.",
+      "keywords": [
+        "walk-in clinic"
+      ]
+    },
+    {
+      "zh": "店員幫我結帳之後，我才發現忘了買眼藥水。",
+      "reference": "After the cashier rang me up, I realized I'd forgotten to buy eye drops.",
+      "keywords": [
+        "ring up"
+      ]
+    }
+  ]
+}
