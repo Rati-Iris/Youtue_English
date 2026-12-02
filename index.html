@@ -960,6 +960,8 @@ async function stopRecording() {
   rec.mr.stop();
   if (rec.sr) { try { rec.sr.stop(); } catch { /* ignore */ } await Promise.race([rec.srDone, sleep(3000)]); }
   await stopped;
+  rec.stream.getTracks().forEach((t) => t.stop());
+  rec.stream = null;
   const blob = new Blob(rec.chunks, { type: rec.mr.mimeType || 'audio/webm' });
   return { url: URL.createObjectURL(blob), heard: (rec.final + ' ' + rec.interim).replace(/\s+/g, ' ').trim(), srError: rec.srError, hasSR: !!rec.sr };
 }
@@ -1091,7 +1093,10 @@ function viewShadow() {
       try {
         await startRecording((t) => { live.textContent = t; });
       } catch (e) {
-        status.textContent = e.name === 'NotAllowedError' ? '麥克風權限被拒絕：請點網址列左側的鎖頭圖示，允許麥克風後重試。' : (e.message || String(e));
+        status.textContent = e.name === 'NotAllowedError' ? '麥克風權限被拒絕：請點網址列左側的鎖頭圖示，允許麥克風後重試。'
+          : e.name === 'NotReadableError' ? '麥克風無法啟動：可能被其他程式（Teams、Zoom、LINE 等）佔用，或 Windows「設定 → 隱私權 → 麥克風」未允許桌面應用程式存取。關閉佔用的程式或調整設定後重試。'
+          : e.name === 'NotFoundError' ? '找不到麥克風：請確認麥克風已接上，且未在 Windows 音效設定中停用。'
+          : (e.message || String(e));
         return;
       }
       recBtn.textContent = '■ 停止'; recBtn.classList.add('on');

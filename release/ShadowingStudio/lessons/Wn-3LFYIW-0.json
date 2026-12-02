@@ -1,0 +1,460 @@
+{
+  "videoId": "Wn-3LFYIW-0",
+  "title": "Talk About Travel | A2 English Practice ✈️ | Listening & Vocabulary",
+  "level": "B1–B2",
+  "article": "In this episode, Tom and Lisa talk about travel. Last month, Lisa flew from London to Italy. Her ticket was expensive, but she thought it was still a good price. At the airport, she went to the check-in desk, got her boarding pass, and then went through the security check. She had to show her passport twice: once at security and once at the gate. She always packs light, so she only had one suitcase and a small bag.\n\nHer flight had a small delay. The departure was 30 minutes late, but the plane landed only 20 minutes late, so it was not a big problem.\n\nIn Rome, Lisa stayed in a small, cheap guest house near the city center. She made a reservation online and booked a single room because she was traveling alone. The room was comfortable, and breakfast was included every morning. She checked in on Monday and checked out on Friday, and she left her key card at reception whenever she went out.\n\nTo get around the city, she mostly used the bus and the metro. She took a taxi only once, and the friendly driver told her about some good restaurants. She did not rent a car because she is not a confident driver in big cities. Every day she went sightseeing. She visited the Colosseum, an amazing monument, and three museums, using a map and a guidebook to explore. She took about 500 photos, ate pizza and pasta every day, and spent too much money on souvenirs. Once, she even missed a bus because she was looking at a beautiful monument.\n\nTom, on the other hand, prefers traveling by train. He enjoys seeing the countryside, and there is no security check or customs. Next, he hopes to visit Japan, but first he needs to save money. They both agree that travel is expensive, but it is worth it.",
+  "summary_zh": [
+    "Lisa 上個月從倫敦搭飛機到義大利，在機場辦理報到、拿登機證並通過安檢，她的班機雖然延誤了 30 分鐘，但最後只晚了 20 分鐘降落。",
+    "她在羅馬市中心附近一間便宜又舒適的民宿住了五天，事先在網路上訂了單人房，而且每天都含早餐。",
+    "她在城裡主要搭公車和地鐵，每天去觀光，參觀了競技場和三間博物館，拍了約 500 張照片，也買了很多紀念品。",
+    "Tom 比較喜歡搭火車旅行，因為可以欣賞鄉村風景，也不用安檢或過海關；他下一個目標是日本，但要先存錢。",
+    "兩人都認為旅行雖然花錢，但非常值得，並提醒聽眾要確認出發時間、別忘了護照。"
+  ],
+  "vocab": [
+    {
+      "word": "boarding pass",
+      "pos": "n.",
+      "kk": "[ˋbordɪŋ ˌpæs]",
+      "zh": "登機證",
+      "quote": "The woman gave me my boarding pass.",
+      "time": 34.72,
+      "example": "Please keep your boarding pass until you get on the plane."
+    },
+    {
+      "word": "security check",
+      "pos": "n.",
+      "kk": "[sɪˋkjʊrətɪ ˌtʃɛk]",
+      "zh": "安全檢查；安檢",
+      "quote": "Then I went through the security check.",
+      "time": 37.52,
+      "example": "The line at the security check was very long this morning."
+    },
+    {
+      "word": "pack light",
+      "pos": "phr.",
+      "kk": "[pæk laɪt]",
+      "zh": "輕裝打包；少帶行李",
+      "quote": "I always pack light when I travel.",
+      "time": 56.16,
+      "example": "If you pack light, you can move around the city more easily."
+    },
+    {
+      "word": "delay",
+      "pos": "n.",
+      "kk": "[dɪˋle]",
+      "zh": "延誤；耽擱",
+      "quote": "Actually, there was a small delay.",
+      "time": 66.4,
+      "example": "There was a two-hour delay because of the storm."
+    },
+    {
+      "word": "departure",
+      "pos": "n.",
+      "kk": "[dɪˋpɑrtʃɚ]",
+      "zh": "出發；離開（班機、車次的起程）",
+      "quote": "The departure was 30 minutes late.",
+      "time": 69.92,
+      "example": "Please check the departure time on your ticket."
+    },
+    {
+      "word": "take off",
+      "pos": "phr. v.",
+      "kk": "[tek ɔf]",
+      "zh": "（飛機）起飛",
+      "quote": "The airplane took off late, but we landed only 20 minutes late.",
+      "time": 75.6,
+      "example": "Turn off your phone before the plane takes off."
+    },
+    {
+      "word": "reservation",
+      "pos": "n.",
+      "kk": "[ˌrɛzɚˋveʃən]",
+      "zh": "預訂；預約",
+      "quote": "Did you make a reservation before your trip?",
+      "time": 94.32,
+      "example": "I made a reservation at a hotel near the station."
+    },
+    {
+      "word": "check out",
+      "pos": "phr. v.",
+      "kk": "[tʃɛk aʊt]",
+      "zh": "（從旅館）退房",
+      "quote": "I checked in on Monday and checked out on Friday.",
+      "time": 116.48,
+      "example": "We need to check out of the hotel by eleven o'clock."
+    },
+    {
+      "word": "reception",
+      "pos": "n.",
+      "kk": "[rɪˋsɛpʃən]",
+      "zh": "（旅館的）櫃檯；接待處",
+      "quote": "I left it at the reception every time I went out.",
+      "time": 126.24,
+      "example": "You can ask for a city map at reception."
+    },
+    {
+      "word": "go sightseeing",
+      "pos": "phr.",
+      "kk": "[go ˋsaɪtˌsiɪŋ]",
+      "zh": "去觀光；遊覽名勝",
+      "quote": "I went sightseeing every day.",
+      "time": 176.56,
+      "example": "We went sightseeing in Kyoto for three days."
+    },
+    {
+      "word": "monument",
+      "pos": "n.",
+      "kk": "[ˋmɑnjəmənt]",
+      "zh": "歷史遺跡；紀念建築",
+      "quote": "It's an amazing monument.",
+      "time": 179.68,
+      "example": "The city is full of old churches and famous monuments."
+    },
+    {
+      "word": "explore",
+      "pos": "v.",
+      "kk": "[ɪkˋsplor]",
+      "zh": "探索；到處遊覽",
+      "quote": "I had a map and a guide book to help me explore the city.",
+      "time": 185.6,
+      "example": "I spent the afternoon exploring the old town on foot."
+    },
+    {
+      "word": "souvenir",
+      "pos": "n.",
+      "kk": "[ˌsuvəˋnɪr]",
+      "zh": "紀念品",
+      "quote": "Yes, I bought some souvenirs for my family.",
+      "time": 213.36,
+      "example": "She bought a small souvenir for each of her friends."
+    },
+    {
+      "word": "customs",
+      "pos": "n.",
+      "kk": "[ˋkʌstəmz]",
+      "zh": "海關",
+      "quote": "Because I can see the countryside and there's no security check or customs.",
+      "time": 339.04,
+      "example": "It took us almost an hour to get through customs."
+    },
+    {
+      "word": "worth it",
+      "pos": "idiom",
+      "kk": "[wɝθ ɪt]",
+      "zh": "值得的",
+      "quote": "Yes, you spend a lot of money when you travel, but it's worth it.",
+      "time": 371.2,
+      "example": "The hike was hard, but the view at the top was worth it."
+    }
+  ],
+  "shadowing": [
+    {
+      "text": "Then I went through the security check.",
+      "start": 37.52,
+      "end": 41.52
+    },
+    {
+      "text": "I had one suitcase and one small bag. I always pack light when I travel.",
+      "start": 56.16,
+      "end": 63.04
+    },
+    {
+      "text": "Actually, there was a small delay. The departure was 30 minutes late.",
+      "start": 66.4,
+      "end": 72.72
+    },
+    {
+      "text": "Yes. The airplane took off late, but we landed only 20 minutes late.",
+      "start": 75.6,
+      "end": 82.0
+    },
+    {
+      "text": "Did you make a reservation before your trip?",
+      "start": 94.32,
+      "end": 96.96
+    },
+    {
+      "text": "Yes, breakfast included every morning. I checked in on Monday and checked out on Friday.",
+      "start": 116.48,
+      "end": 123.52
+    },
+    {
+      "text": "A key card. I left it at the reception every time I went out.",
+      "start": 126.24,
+      "end": 130.72
+    },
+    {
+      "text": "I went sightseeing every day. I visited the coliseum. It's an amazing monument.",
+      "start": 176.56,
+      "end": 183.44
+    },
+    {
+      "text": "Yes, I bought some souvenirs for my family. I spent too much money on souvenirs.",
+      "start": 213.36,
+      "end": 221.04
+    },
+    {
+      "text": "Yes, you spend a lot of money when you travel, but it's worth it.",
+      "start": 371.2,
+      "end": 375.92
+    }
+  ],
+  "mcq": [
+    {
+      "word": "boarding pass",
+      "q": "Lisa said, \"The woman gave me my boarding pass.\" What is a boarding pass?",
+      "options": [
+        "護照",
+        "登機證",
+        "行李牌",
+        "火車月票"
+      ],
+      "answer": 1,
+      "explain": "[0:34] boarding pass 是在報到櫃檯拿到、用來登機的「登機證」。護照是 passport；行李牌是 luggage tag；月票是 monthly pass。"
+    },
+    {
+      "word": "pack light",
+      "q": "\"I always pack light when I travel.\" What does \"pack light\" mean?",
+      "options": [
+        "在行李裡放手電筒",
+        "打包得很快",
+        "在白天打包",
+        "只帶少量行李"
+      ],
+      "answer": 3,
+      "explain": "[1:00] pack light 指「輕裝出行、少帶行李」，所以 Lisa 只帶一個行李箱和一個小包。light 在這裡是「輕的」，不是「燈光」，也和速度或時間無關。"
+    },
+    {
+      "word": "delay",
+      "q": "\"Actually, there was a small delay.\" What does \"delay\" mean here?",
+      "options": [
+        "延誤",
+        "取消",
+        "轉機",
+        "提早出發"
+      ],
+      "answer": 0,
+      "explain": "[1:06] delay 是「延誤」，後面說出發晚了 30 分鐘。取消是 cancellation；轉機是 transfer；提早則和 delay 意思相反。"
+    },
+    {
+      "word": "departure",
+      "q": "\"The departure was 30 minutes late.\" Departure means…",
+      "options": [
+        "抵達",
+        "登機門",
+        "出發",
+        "降落"
+      ],
+      "answer": 2,
+      "explain": "[1:09] departure 是「出發、起程」。抵達是 arrival（影片稍後也有出現）；登機門是 gate；降落是 land / landing。"
+    },
+    {
+      "word": "take off",
+      "q": "\"The airplane took off late.\" What did the airplane do?",
+      "options": [
+        "降落",
+        "起飛",
+        "被拆開",
+        "被取消"
+      ],
+      "answer": 1,
+      "explain": "[1:15] take off 用在飛機時是「起飛」，和後面的 landed（降落）相對。take off 雖然也可指「脫下（衣物）」，但這裡不是拆開；取消是 cancel。"
+    },
+    {
+      "word": "reservation",
+      "q": "\"Did you make a reservation before your trip?\" A reservation is…",
+      "options": [
+        "預訂",
+        "收據",
+        "退款",
+        "抱怨"
+      ],
+      "answer": 0,
+      "explain": "[1:34] make a reservation 是「預訂」，Lisa 回答她在網路上 made a booking，意思相同。收據是 receipt；退款是 refund；抱怨是 complaint。"
+    },
+    {
+      "word": "reception",
+      "q": "\"I left it at the reception every time I went out.\" Where did she leave her key card?",
+      "options": [
+        "在房間裡",
+        "在公車站",
+        "在餐廳",
+        "在旅館櫃檯"
+      ],
+      "answer": 3,
+      "explain": "[2:06] reception 在旅館裡指「櫃檯、接待處」，客人外出時可把鑰匙卡寄放在那裡。reception 也有「招待會、接收訊號」的意思，但這裡指旅館櫃檯。"
+    },
+    {
+      "word": "go sightseeing",
+      "q": "\"I went sightseeing every day.\" What did Lisa do?",
+      "options": [
+        "去看醫生",
+        "去購物",
+        "去參觀名勝景點",
+        "去健身"
+      ],
+      "answer": 2,
+      "explain": "[2:56] go sightseeing 是「去觀光、遊覽景點」，她接著說參觀了競技場。sight 有「景點」的意思，和看醫生、購物、健身無關。"
+    },
+    {
+      "word": "souvenir",
+      "q": "\"I bought some souvenirs for my family.\" Souvenirs are…",
+      "options": [
+        "紀念品",
+        "明信片郵票",
+        "零食",
+        "優惠券"
+      ],
+      "answer": 0,
+      "explain": "[3:33] souvenir 是旅行時買來留念或送人的「紀念品」。郵票是 stamp；零食是 snack；優惠券是 coupon。"
+    },
+    {
+      "word": "customs",
+      "q": "Tom likes trains because \"there's no security check or customs.\" What is \"customs\" here?",
+      "options": [
+        "風俗習慣",
+        "顧客",
+        "服裝",
+        "海關"
+      ],
+      "answer": 3,
+      "explain": "[5:39] 複數 customs 在旅行情境中指「海關」。單數 custom 是「習俗」，容易混淆；顧客是 customer；服裝是 costume。"
+    }
+  ],
+  "cloze": [
+    {
+      "sentence": "At the airport, Lisa got her ______ pass at the check-in desk.",
+      "answer": "boarding",
+      "hint": "b…（登機）",
+      "explain": "boarding pass 是「登機證」，在報到櫃檯取得。"
+    },
+    {
+      "sentence": "She always ______ light, so she only had one suitcase and a small bag.",
+      "answer": "packs",
+      "hint": "p…（打包）",
+      "explain": "pack light 表示「輕裝出行」，主詞 she 為第三人稱單數，現在式要用 packs。"
+    },
+    {
+      "sentence": "Her flight had a small ______, but it was not a big problem.",
+      "answer": "delay",
+      "hint": "d…（延誤）",
+      "explain": "a small delay 表示「小小的延誤」，delay 在此作名詞。"
+    },
+    {
+      "sentence": "The ______ was 30 minutes late.",
+      "answer": "departure",
+      "hint": "d…（出發）",
+      "explain": "departure 是名詞「出發、起程」，與 arrival（抵達）相對。"
+    },
+    {
+      "sentence": "The plane ______ off late, but it landed only 20 minutes late.",
+      "answer": "took",
+      "hint": "t…（起飛，過去式）",
+      "explain": "take off 是「起飛」，描述過去的事要用過去式 took off。"
+    },
+    {
+      "sentence": "She made a ______ online and booked a single room.",
+      "answer": "reservation",
+      "hint": "r…（預訂）",
+      "explain": "make a reservation 是固定搭配，意思是「預訂」。"
+    },
+    {
+      "sentence": "She checked in on Monday and checked ______ on Friday.",
+      "answer": "out",
+      "hint": "o…（退房的介副詞）",
+      "explain": "check in 是入住，check out 是「退房」。"
+    },
+    {
+      "sentence": "She left her key card at ______ whenever she went out.",
+      "answer": "reception",
+      "hint": "r…（旅館櫃檯）",
+      "explain": "reception 指旅館的「櫃檯、接待處」。"
+    },
+    {
+      "sentence": "She visited the Colosseum, an amazing ______.",
+      "answer": "monument",
+      "hint": "m…（歷史遺跡）",
+      "explain": "monument 是「歷史遺跡、紀念建築」，競技場就是著名的例子。"
+    },
+    {
+      "sentence": "She ate pizza every day and spent too much money on ______.",
+      "answer": "souvenirs",
+      "hint": "s…（紀念品）",
+      "explain": "souvenir 是可數名詞「紀念品」，這裡泛指多個，要用複數 souvenirs。"
+    }
+  ],
+  "translate": [
+    {
+      "zh": "登機前請準備好你的登機證。",
+      "reference": "Please have your boarding pass ready before you get on the plane.",
+      "keywords": [
+        "boarding pass"
+      ]
+    },
+    {
+      "zh": "我們花了二十分鐘才通過安檢。",
+      "reference": "It took us twenty minutes to go through the security check.",
+      "keywords": [
+        "security check"
+      ]
+    },
+    {
+      "zh": "我旅行時總是輕裝出行。",
+      "reference": "I always pack light when I travel.",
+      "keywords": [
+        "pack light"
+      ]
+    },
+    {
+      "zh": "因為天氣不好，我們的班機延誤了一個小時。",
+      "reference": "There was a one-hour delay on our flight because of the bad weather.",
+      "keywords": [
+        "delay"
+      ]
+    },
+    {
+      "zh": "飛機起飛和降落時，我喜歡看窗外的雲。",
+      "reference": "I like to look out at the clouds when the plane takes off and lands.",
+      "keywords": [
+        "take off"
+      ]
+    },
+    {
+      "zh": "你出發前有先訂房嗎？",
+      "reference": "Did you make a reservation before your trip?",
+      "keywords": [
+        "reservation"
+      ]
+    },
+    {
+      "zh": "我們必須在中午前退房，並把鑰匙卡還給櫃檯。",
+      "reference": "We have to check out before noon and return the key card to reception.",
+      "keywords": [
+        "check out",
+        "reception"
+      ]
+    },
+    {
+      "zh": "我們明天打算去市區觀光，探索老城區。",
+      "reference": "Tomorrow we plan to go sightseeing in the city and explore the old town.",
+      "keywords": [
+        "go sightseeing",
+        "explore"
+      ]
+    },
+    {
+      "zh": "我買了一些紀念品給我的家人。",
+      "reference": "I bought some souvenirs for my family.",
+      "keywords": [
+        "souvenir"
+      ]
+    },
+    {
+      "zh": "旅行很花錢，但很值得。",
+      "reference": "Travel is expensive, but it's worth it.",
+      "keywords": [
+        "worth it"
+      ]
+    }
+  ]
+}
