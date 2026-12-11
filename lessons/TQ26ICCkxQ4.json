@@ -1,0 +1,458 @@
+{
+  "videoId": "TQ26ICCkxQ4",
+  "title": "😳 聽得懂英文，卻說不出口？先練這 20 句，嘴巴慢慢變順 (B1-B2)",
+  "level": "B1–B2",
+  "article": "Many English learners can understand a lot when they listen, but when it is their turn to speak, their mouth suddenly stops. This lesson explains that the problem is usually not listening. It is output. Input is what you receive, like listening and reading. Output is what you produce, like speaking and writing.\n\nThe teacher suggests a simple solution: instead of trying to create perfect English from zero, use small, ready sentences. These \"speaking blocks\" help you answer, ask, react, and continue a conversation. For example, \"Let me think\" gives you time when you panic, and \"Let me try again\" helps you fix a sentence when you feel stuck. Phrases like \"I'm not sure,\" \"I think so,\" and \"That makes sense\" are short but powerful.\n\nReaction sentences such as \"That sounds interesting\" and \"Same here\" show that you are really listening, and they keep the conversation alive. When you do not understand, you do not need to pretend. You can say, \"Could you say that again?\" or \"Could you speak a little more slowly?\" Honest English is better than silent fear. Sentences like \"I'm still learning\" and \"I may speak slowly, but I'm happy to try\" show that you are willing to communicate, and they reduce pressure.\n\nWhy is speaking harder than listening? When you listen, the sentence is already made for you. When you speak, you must choose words, grammar, pronunciation, and meaning at the same time. Speaking is a different skill, and it needs mouth practice.\n\nThe teacher recommends a daily system: listen and repeat the sentences, choose five for today, make your own examples, and practice aloud, even for one minute. When sentences feel familiar, they come out faster. Asking for help is not a weakness, and confidence grows through action. Start small, repeat often, and use real sentences.",
+  "summary_zh": [
+    "許多學習者聽得懂英文卻說不出口，問題通常不在聽力，而在「輸出」（說和寫）。",
+    "影片教 20 句簡單實用的「現成句子」，幫助你爭取時間、修正說法、表達不確定、做出反應，以及在聽不懂時請對方重複或放慢。",
+    "說比聽難，是因為說話時要同時選擇字詞、文法、發音和意思，因此需要開口練習，而不只是用眼睛和耳朵。",
+    "老師建議每天挑五句，用自己的例子大聲練習，即使一分鐘也有幫助；目標不是完美的英文，而是讓對話持續下去，自信來自行動。"
+  ],
+  "vocab": [
+    {
+      "word": "output",
+      "pos": "n.",
+      "kk": "[ˈaʊtˌpʊt]",
+      "zh": "輸出（指說、寫等產出）",
+      "quote": "Many learners do not have a listening problem. They have an output problem.",
+      "time": 35.0,
+      "example": "Writing a diary every day is a good way to increase your output in English."
+    },
+    {
+      "word": "panic",
+      "pos": "v.",
+      "kk": "[ˈpænɪk]",
+      "zh": "驚慌、慌張",
+      "quote": "When someone asks me a question, I panic.",
+      "time": 108.96,
+      "example": "Don't panic if you forget a word; just explain the idea simply."
+    },
+    {
+      "word": "give up",
+      "pos": "phr. v.",
+      "kk": "[gɪv ʌp]",
+      "zh": "放棄",
+      "quote": "So, I do not need to give up.",
+      "time": 133.04,
+      "example": "She almost gave up, but she kept practicing and finally passed the test."
+    },
+    {
+      "word": "feel stuck",
+      "pos": "phr.",
+      "kk": "[fil stʌk]",
+      "zh": "感到卡住、不知如何繼續",
+      "quote": "They help fix a moment when you feel stuck.",
+      "time": 145.92,
+      "example": "When I feel stuck in a conversation, I ask a simple question."
+    },
+    {
+      "word": "make sense",
+      "pos": "idiom",
+      "kk": "[mek sɛns]",
+      "zh": "有道理、說得通；能理解",
+      "quote": "Bus stop. That makes sense.",
+      "time": 745.88,
+      "example": "Your explanation makes sense to me now."
+    },
+    {
+      "word": "logical",
+      "pos": "adj.",
+      "kk": "[ˈlɑdʒɪkḷ]",
+      "zh": "合乎邏輯的",
+      "quote": "So it means I understand and the idea is logical?",
+      "time": 248.0,
+      "example": "It is logical to practice the most useful sentences first."
+    },
+    {
+      "word": "conversational",
+      "pos": "adj.",
+      "kk": "[ˌkɑnvɚˈseʃənḷ]",
+      "zh": "口語的、適合日常對話的",
+      "quote": "Same here sounds a little more conversational.",
+      "time": 331.32,
+      "example": "His writing style is relaxed and conversational."
+    },
+    {
+      "word": "pretend",
+      "pos": "v.",
+      "kk": "[prɪˈtɛnd]",
+      "zh": "假裝",
+      "quote": "So I do not need to pretend I understand.",
+      "time": 487.56,
+      "example": "He pretended to be busy so he wouldn't have to answer."
+    },
+    {
+      "word": "willing",
+      "pos": "adj.",
+      "kk": "[ˈwɪlɪŋ]",
+      "zh": "願意的",
+      "quote": "You tell the other person, I am learning, but I am willing to communicate.",
+      "time": 563.16,
+      "example": "Are you willing to help me practice my English?"
+    },
+    {
+      "word": "permission",
+      "pos": "n.",
+      "kk": "[pɚˈmɪʃən]",
+      "zh": "許可、允許",
+      "quote": "It gives me permission to be simple.",
+      "time": 583.36,
+      "example": "You need permission from your manager to leave early."
+    },
+    {
+      "word": "correction",
+      "pos": "n.",
+      "kk": "[kəˈrɛkʃən]",
+      "zh": "糾正、修正",
+      "quote": "This is useful when you want help or correction.",
+      "time": 599.84,
+      "example": "My teacher wrote corrections in red on my essay."
+    },
+    {
+      "word": "familiar",
+      "pos": "adj.",
+      "kk": "[fəˈmɪljɚ]",
+      "zh": "熟悉的",
+      "quote": "Repeat them until they feel familiar.",
+      "time": 844.84,
+      "example": "After a week, the new route to work felt familiar."
+    },
+    {
+      "word": "reduce",
+      "pos": "v.",
+      "kk": "[rɪˈdjus]",
+      "zh": "減少、降低",
+      "quote": "Ready sentences reduce thinking pressure.",
+      "time": 919.56,
+      "example": "Taking deep breaths can reduce stress before a speech."
+    },
+    {
+      "word": "embarrassed",
+      "pos": "adj.",
+      "kk": "[ɪmˈbærəst]",
+      "zh": "尷尬的、難為情的",
+      "quote": "I usually feel embarrassed when I ask for help.",
+      "time": 1147.36,
+      "example": "I felt embarrassed when I called my teacher by the wrong name."
+    },
+    {
+      "word": "confidence",
+      "pos": "n.",
+      "kk": "[ˈkɑnfədəns]",
+      "zh": "自信、信心",
+      "quote": "And confidence grows through action.",
+      "time": 1316.76,
+      "example": "Speaking every day helped her build confidence."
+    }
+  ],
+  "shadowing": [
+    {
+      "text": "Many learners do not have a listening problem. They have an output problem.",
+      "start": 35.0,
+      "end": 40.8
+    },
+    {
+      "text": "When someone asks me a question, I panic.",
+      "start": 108.96,
+      "end": 113.48
+    },
+    {
+      "text": "Use this when your first sentence feels wrong or you want to say it better.",
+      "start": 128.16,
+      "end": 133.04
+    },
+    {
+      "text": "They help fix a moment when you feel stuck.",
+      "start": 145.92,
+      "end": 149.76
+    },
+    {
+      "text": "Reactions keep the conversation alive.",
+      "start": 297.2,
+      "end": 300.44
+    },
+    {
+      "text": "Many learners do that, but repair sentences help you stay in the conversation honestly.",
+      "start": 500.52,
+      "end": 506.04
+    },
+    {
+      "text": "Start with these 20 sentences. Repeat them until they feel familiar.",
+      "start": 844.84,
+      "end": 849.68
+    },
+    {
+      "text": "Ready sentences reduce thinking pressure.",
+      "start": 919.56,
+      "end": 923.36
+    },
+    {
+      "text": "I usually feel embarrassed when I ask for help.",
+      "start": 1147.36,
+      "end": 1150.72
+    },
+    {
+      "text": "Asking for help is not a weakness. It is a speaking skill.",
+      "start": 1158.52,
+      "end": 1162.6
+    }
+  ],
+  "mcq": [
+    {
+      "word": "output",
+      "q": "\"They have an output problem.\" 這裡的 output 指的是？",
+      "options": [
+        "輸出（說、寫）",
+        "輸入（聽、讀）",
+        "發音",
+        "文法"
+      ],
+      "answer": 0,
+      "explain": "影片 [0:35]–[0:47] 說明 output 是你產出的東西，如說和寫；input（輸入）才是聽和讀，發音與文法只是說話的一部分。"
+    },
+    {
+      "word": "panic",
+      "q": "\"When someone asks me a question, I panic.\" panic 的意思是？",
+      "options": [
+        "感到無聊",
+        "驚慌失措",
+        "大聲回答",
+        "假裝聽懂"
+      ],
+      "answer": 1,
+      "explain": "[1:48] panic 指突然慌張、不知所措。無聊是 bored，假裝是 pretend，都不是本意。"
+    },
+    {
+      "word": "give up",
+      "q": "\"So, I do not need to give up.\" give up 的意思是？",
+      "options": [
+        "舉手",
+        "重新開始",
+        "放棄",
+        "起床"
+      ],
+      "answer": 2,
+      "explain": "[2:13] give up 是「放棄」。說錯時可以說 Let me try again，而不必放棄。重新開始是 start again，舉手是 raise your hand。"
+    },
+    {
+      "word": "feel stuck",
+      "q": "\"when you feel stuck\" 是什麼感覺？",
+      "options": [
+        "感到很累",
+        "感到開心",
+        "感到生病",
+        "卡住、不知怎麼繼續"
+      ],
+      "answer": 3,
+      "explain": "[2:25] feel stuck 指說話卡住、接不下去，所以需要 repair sentences。其他選項與影片情境無關。"
+    },
+    {
+      "word": "make sense",
+      "q": "\"That makes sense.\" 最接近的意思是？",
+      "options": [
+        "聽起來很有趣",
+        "有道理、我懂了",
+        "我不確定",
+        "我也是"
+      ],
+      "answer": 1,
+      "explain": "[4:04]、[12:25] That makes sense 表示理解且覺得合乎邏輯。「聽起來有趣」是 That sounds interesting，「我也是」是 Same here / Me too。"
+    },
+    {
+      "word": "pretend",
+      "q": "\"I do not need to pretend I understand.\" pretend 的意思是？",
+      "options": [
+        "假裝",
+        "承認",
+        "忘記",
+        "確認"
+      ],
+      "answer": 0,
+      "explain": "[8:07] 影片解釋 pretend 是 act like something is true when it is not，也就是假裝。承認是 admit，確認是 check。"
+    },
+    {
+      "word": "willing",
+      "q": "\"I am willing to communicate.\" willing 的意思是？",
+      "options": [
+        "害怕的",
+        "擅長的",
+        "願意的",
+        "被迫的"
+      ],
+      "answer": 2,
+      "explain": "[9:23] 影片說 willing means I am open and ready，即「願意的」。被迫是 forced，擅長是 good at。"
+    },
+    {
+      "word": "familiar",
+      "q": "\"Repeat them until they feel familiar.\" familiar 的意思是？",
+      "options": [
+        "奇怪的",
+        "困難的",
+        "正式的",
+        "熟悉的"
+      ],
+      "answer": 3,
+      "explain": "[14:04]–[14:09] familiar 意為 not strange anymore，即「熟悉的」，與「奇怪的」相反。"
+    },
+    {
+      "word": "reduce",
+      "q": "\"Ready sentences reduce thinking pressure.\" reduce 的意思是？",
+      "options": [
+        "減少",
+        "增加",
+        "製造",
+        "忽略"
+      ],
+      "answer": 0,
+      "explain": "[15:19]–[15:23] reduce means make smaller，即減少。增加是 increase，正好相反。"
+    },
+    {
+      "word": "embarrassed",
+      "q": "\"I usually feel embarrassed when I ask for help.\" embarrassed 的意思是？",
+      "options": [
+        "興奮的",
+        "尷尬、難為情的",
+        "生氣的",
+        "自信的"
+      ],
+      "answer": 1,
+      "explain": "[19:07]–[19:10] 影片說 embarrassed means you feel shy or uncomfortable，即尷尬。自信是 confident，正好相反。"
+    }
+  ],
+  "cloze": [
+    {
+      "sentence": "Many learners do not have a listening problem. They have an ______ problem.",
+      "answer": "output",
+      "hint": "o…（輸出）",
+      "explain": "影片指出學習者的問題多在「輸出」，即說和寫。"
+    },
+    {
+      "sentence": "When someone asks me a question, I ______.",
+      "answer": "panic",
+      "hint": "p…（驚慌）",
+      "explain": "panic 作動詞，表示突然慌張。"
+    },
+    {
+      "sentence": "If your first sentence feels wrong, you do not need to give ______; just say \"Let me try again.\"",
+      "answer": "up",
+      "hint": "u…（give ___ 放棄）",
+      "explain": "give up 是片語動詞「放棄」。"
+    },
+    {
+      "sentence": "Repair sentences help fix a moment when you feel ______.",
+      "answer": "stuck",
+      "hint": "s…（卡住的）",
+      "explain": "feel stuck 表示卡住、接不下去。"
+    },
+    {
+      "sentence": "Same here sounds a little more ______ than me, too.",
+      "answer": "conversational",
+      "hint": "c…（口語的）",
+      "explain": "conversational 指適合日常對話的、口語的。"
+    },
+    {
+      "sentence": "Repair sentences mean you do not need to ______ you understand.",
+      "answer": "pretend",
+      "hint": "p…（假裝）",
+      "explain": "pretend 意思是假裝某事是真的。"
+    },
+    {
+      "sentence": "I am learning, but I am ______ to communicate.",
+      "answer": "willing",
+      "hint": "w…（願意的）",
+      "explain": "be willing to + 原形動詞，表示願意做某事。"
+    },
+    {
+      "sentence": "Repeat the sentences until they feel ______.",
+      "answer": "familiar",
+      "hint": "f…（熟悉的）",
+      "explain": "familiar 表示熟悉、不再陌生，句子熟悉了就會說得更快。"
+    },
+    {
+      "sentence": "Ready sentences ______ thinking pressure.",
+      "answer": "reduce",
+      "hint": "r…（減少）",
+      "explain": "reduce 表示使變小、減少。"
+    },
+    {
+      "sentence": "You are building real speaking ______, and it grows through action.",
+      "answer": "confidence",
+      "hint": "c…（自信）",
+      "explain": "confidence 是名詞「自信」，影片說自信來自行動。"
+    }
+  ],
+  "translate": [
+    {
+      "zh": "我有很多輸入，但輸出不夠。",
+      "reference": "I have a lot of input, but not enough output.",
+      "keywords": [
+        "output"
+      ]
+    },
+    {
+      "zh": "有人問我問題時，我會很慌張。",
+      "reference": "When someone asks me a question, I panic.",
+      "keywords": [
+        "panic"
+      ]
+    },
+    {
+      "zh": "即使說錯了，也不要放棄。",
+      "reference": "Even if you make a mistake, don't give up.",
+      "keywords": [
+        "give up"
+      ]
+    },
+    {
+      "zh": "當我在對話中卡住時，我會說「讓我想一下」。",
+      "reference": "When I feel stuck in a conversation, I say, \"Let me think.\"",
+      "keywords": [
+        "feel stuck"
+      ]
+    },
+    {
+      "zh": "你的解釋很有道理。",
+      "reference": "Your explanation makes sense.",
+      "keywords": [
+        "make sense"
+      ]
+    },
+    {
+      "zh": "我常常微笑說「是」，假裝我聽懂了。",
+      "reference": "I often smile and say yes, pretending that I understand.",
+      "keywords": [
+        "pretend"
+      ]
+    },
+    {
+      "zh": "我說得很慢，但我願意溝通。",
+      "reference": "I speak slowly, but I am willing to communicate.",
+      "keywords": [
+        "willing"
+      ]
+    },
+    {
+      "zh": "每天大聲練習，直到這些句子變得熟悉。",
+      "reference": "Practice aloud every day until these sentences feel familiar.",
+      "keywords": [
+        "familiar"
+      ]
+    },
+    {
+      "zh": "開口請別人幫忙時，我常覺得很尷尬。",
+      "reference": "I often feel embarrassed when I ask someone for help.",
+      "keywords": [
+        "embarrassed"
+      ]
+    },
+    {
+      "zh": "現成的句子可以減少壓力，並幫助你建立自信。",
+      "reference": "Ready sentences can reduce pressure and help you build confidence.",
+      "keywords": [
+        "reduce",
+        "confidence"
+      ]
+    }
+  ]
+}

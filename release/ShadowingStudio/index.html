@@ -631,7 +631,9 @@ async function loadVideo(id) {
   ]);
   if (S.videoId !== id) return;
   if (lesson.status === 'fulfilled') S.lesson = lesson.value;
-  if (tr.status === 'fulfilled') {
+  if (tr.status === 'fulfilled' && tr.value.pending) {
+    waitTranscript(id, tr.value);
+  } else if (tr.status === 'fulfilled') {
     S.title = tr.value.title || '';
     S.sentences = buildSentences(tr.value.lines || []);
     computeSpeakers();
@@ -648,6 +650,22 @@ async function loadVideo(id) {
   $('#videoTitle').textContent = S.title;
   addHistory(id, S.title, !!S.lesson);
   renderAll();
+}
+// subtitles disabled and Whisper is transcribing: show progress, reload the video when done
+function waitTranscript(id, p) {
+  const pct = p.total ? Math.min(100, Math.round((p.done / p.total) * 100)) : null;
+  const eta = p.eta > 0 ? `，估計還要 ${Math.max(1, Math.round(p.eta / 60))} 分鐘` : '';
+  $('#subList').replaceChildren(el('li', { class: 'subs-empty' },
+    '這支影片沒有字幕，正在用語音辨識產生…',
+    el('br'), pct == null ? '準備中' : `已辨識 ${Math.round(p.done)} / ${Math.round(p.total)} 秒（${pct}%）${eta}`,
+    el('br'), el('span', { class: 'note', text: '完成後會自動載入字幕，不用重新整理。' })));
+  setTimeout(async () => {
+    if (S.videoId !== id) return;
+    let r;
+    try { r = await fetchJSON('/api/transcript?v=' + encodeURIComponent(id)); } catch { return waitTranscript(id, p); }
+    if (S.videoId !== id) return;
+    if (r.pending) waitTranscript(id, r); else loadVideo(id);
+  }, 5000);
 }
 
 /* ================= history (saved in this browser) ================= */
@@ -879,7 +897,9 @@ function say(text, rate = 0.9) {
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = 'en-US'; u.rate = rate;
-  const v = speechSynthesis.getVoices().find((x) => /en[-_]US/i.test(x.lang));
+  // prefer an installed (local) voice: Edge's "Online (Natural)" voices fail silently when the network blocks them
+  const en = speechSynthesis.getVoices().filter((x) => /en[-_]US/i.test(x.lang));
+  const v = en.find((x) => x.localService) || en[0];
   if (v) u.voice = v;
   speechSynthesis.speak(u);
 }
@@ -898,9 +918,14 @@ function viewArticle() {
 }
 
 /* ================= step: vocab ================= */
-function sentenceContaining(t) {
+function sentenceContaining(t, quote) {
   const i = sentenceAt(t + 0.3);
-  return i >= 0 ? S.sentences[i] : { start: t, end: t + 5 };
+  if (i < 0) return { start: t, end: t + 5 };
+  // the quote may span several subtitle sentences: extend until its word count is covered
+  const need = quote ? tokenize(quote).length : 0;
+  let j = i, got = tokenize(S.sentences[i].text).length;
+  while (got < need && j + 1 < S.sentences.length && j - i < 3) { j++; got += tokenize(S.sentences[j].text).length; }
+  return { start: S.sentences[i].start, end: S.sentences[j].end };
 }
 function viewVocab() {
   const L = S.lesson;
@@ -916,7 +941,7 @@ function viewVocab() {
         el('td', { class: 'mono', text: v.kk }),
         el('td', { text: v.zh }),
         el('td', {},
-          el('button', { class: 'btn small ghost mono', type: 'button', text: '▶ ' + fmt(v.time), onclick: () => { const s = sentenceContaining(v.time); playSegment(s.start, s.end); } }),
+          el('button', { class: 'btn small ghost mono', type: 'button', text: '▶ ' + fmt(v.time), onclick: () => { const s = sentenceContaining(v.time, v.quote); playSegment(s.start, s.end); } }),
           ' ', el('span', { class: 'quote', text: v.quote })),
         el('td', { text: v.example }),
       ))))),

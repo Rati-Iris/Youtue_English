@@ -1,0 +1,453 @@
+{
+  "videoId": "NA_HGnwKQM8",
+  "title": "初級英文跟讀練習 (A1-A2) | 輕鬆提升口說實力",
+  "level": "B1–B2",
+  "article": "Many English learners can understand a lot when they listen, but they freeze when they have to speak about big topics like their future. In this podcast episode, Mia and her friend Leo practice talking about one exciting and personal topic: studying abroad.\n\nFirst, Mia teaches a natural way to talk about plans: \"I've been thinking about it a lot.\" This sounds more personal than \"I think about it,\" because it shows the idea has been on your mind recently. If someone asks which country, you can say, \"I'm mainly thinking about Canada or Australia.\" When you explain your reason, starting with \"Honestly\" makes your answer feel sincere, for example, \"Honestly, I want to improve my English and experience a new culture.\"\n\nNext, they talk about worries. Living alone far from family can be scary, but at the same time, it can help you become more independent. Money is another real concern. Tuition and living expenses, such as food, rent and transport, are often the biggest concerns for students. Family support also makes a huge difference. Leo practices saying, \"Surprisingly, my parents were very encouraging.\"\n\nThe hardest part is often adapting to a new environment and speaking confidently every day. Mia explains that feeling strange at first is completely normal, and slowly everyone adapts. She also reminds Leo that confidence does not come first. It grows through practice. One great way to practice is shadowing: listening to a sentence and repeating it out loud, copying its rhythm and sound.\n\nFinally, Mia gives a challenge. Choose one of your goals and talk about it out loud in English this week, even just to yourself in front of a mirror. Don't worry about being perfect. Speak first, and confidence follows.",
+  "summary_zh": [
+    "這集 Podcast 教學習者如何用自然的英文談論出國留學和未來計畫。",
+    "重點句型包括「I've been thinking about it a lot」表示最近一直在想，以及用「Honestly」開頭讓回答更真誠。",
+    "談到擔憂時，可以用 at the same time 同時表達害怕與期待，並用 tuition、living expenses、concern 冷靜地談論金錢問題。",
+    "適應新環境（adapt）是最難的部分，但這很正常；自信來自練習，而不是先有自信才開口。",
+    "主持人鼓勵聽眾用跟讀（shadowing）練習，並在這週大聲用英文談論自己的一個目標。"
+  ],
+  "vocab": [
+    {
+      "word": "study abroad",
+      "pos": "phr. v.",
+      "kk": "[ˈstʌdɪ əˈbrɔd]",
+      "zh": "出國留學",
+      "quote": "today we're going to practice talking about something exciting and personal, studying abroad and future plans.",
+      "time": 24.6,
+      "example": "My cousin plans to study abroad in Japan after high school."
+    },
+    {
+      "word": "experience",
+      "pos": "v.",
+      "kk": "[ɪkˈspɪrɪəns]",
+      "zh": "體驗、經歷",
+      "quote": "Honestly, I want to improve my English and experience a new culture.",
+      "time": 177.04,
+      "example": "Traveling alone let me experience a completely different way of life."
+    },
+    {
+      "word": "independent",
+      "pos": "adj.",
+      "kk": "[ˌɪndɪˈpɛndənt]",
+      "zh": "獨立的、自主的",
+      "quote": "Independent means doing things on your own, without help, taking care of yourself.",
+      "time": 252.12,
+      "example": "Working part-time in college made me more independent."
+    },
+    {
+      "word": "at the same time",
+      "pos": "phr.",
+      "kk": "[æt ðə sem taɪm]",
+      "zh": "同時；然而",
+      "quote": "It's scary, but at the same time, it's exciting.",
+      "time": 276.4,
+      "example": "Moving to a new city is stressful, but at the same time, it's a great adventure."
+    },
+    {
+      "word": "tuition",
+      "pos": "n.",
+      "kk": "[tjuˈɪʃən]",
+      "zh": "學費",
+      "quote": "Tuition is the money you pay for school or university.",
+      "time": 326.6,
+      "example": "The tuition at that university went up again this year."
+    },
+    {
+      "word": "living expenses",
+      "pos": "n.",
+      "kk": "[ˈlɪvɪŋ ɪkˈspɛnsɪz]",
+      "zh": "生活開銷",
+      "quote": "And living expenses are your daily costs: food, rent, transport.",
+      "time": 329.72,
+      "example": "Living expenses in big cities can be very high."
+    },
+    {
+      "word": "concern",
+      "pos": "n.",
+      "kk": "[kənˈsɝn]",
+      "zh": "擔憂、關心的事",
+      "quote": "Money is my biggest concern.",
+      "time": 355.96,
+      "example": "Safety is our main concern when choosing an apartment."
+    },
+    {
+      "word": "encouraging",
+      "pos": "adj.",
+      "kk": "[ɪnˈkɝɪdʒɪŋ]",
+      "zh": "給予鼓勵的、令人振奮的",
+      "quote": "Surprisingly, yes. They were very encouraging.",
+      "time": 385.76,
+      "example": "My coach was very encouraging when I lost the game."
+    },
+    {
+      "word": "make a huge difference",
+      "pos": "idiom",
+      "kk": "[mek ə hjudʒ ˈdɪfərəns]",
+      "zh": "產生很大的影響",
+      "quote": "And family support makes a huge difference.",
+      "time": 426.12,
+      "example": "Getting enough sleep can make a huge difference to your mood."
+    },
+    {
+      "word": "adapt",
+      "pos": "v.",
+      "kk": "[əˈdæpt]",
+      "zh": "適應、調整",
+      "quote": "When you move somewhere new, you have to adapt.",
+      "time": 479.12,
+      "example": "It took me a few months to adapt to my new school."
+    },
+    {
+      "word": "out loud",
+      "pos": "adv.",
+      "kk": "[aʊt laʊd]",
+      "zh": "大聲地、出聲地",
+      "quote": "Shadowing means listening to a sentence and repeating it out loud, copying the rhythm and the sound.",
+      "time": 566.92,
+      "example": "Try reading the story out loud to practice your pronunciation."
+    },
+    {
+      "word": "fluency",
+      "pos": "n.",
+      "kk": "[ˈfluənsɪ]",
+      "zh": "流利度",
+      "quote": "That's real fluency training.",
+      "time": 586.8,
+      "example": "Talking with friends every day improved her fluency a lot."
+    },
+    {
+      "word": "sincere",
+      "pos": "adj.",
+      "kk": "[sɪnˈsɪr]",
+      "zh": "真誠的",
+      "quote": "You use it to sound open and sincere.",
+      "time": 647.4,
+      "example": "He gave me a sincere apology for being late."
+    },
+    {
+      "word": "overuse",
+      "pos": "v.",
+      "kk": "[ˌovɚˈjuz]",
+      "zh": "過度使用",
+      "quote": "A common mistake, don't overuse it in one conversation or it loses its power.",
+      "time": 663.44,
+      "example": "If you overuse the word \"very,\" your writing can sound boring."
+    }
+  ],
+  "shadowing": [
+    {
+      "text": "I think about studying abroad a lot, but I never know how to talk about it in English.",
+      "start": 34.48,
+      "end": 42.0
+    },
+    {
+      "text": "Honestly, I want to improve my English and experience a new culture.",
+      "start": 177.04,
+      "end": 182.0
+    },
+    {
+      "text": "But, at the same time, it would help me become more independent.",
+      "start": 296.84,
+      "end": 302.36
+    },
+    {
+      "text": "Tuition and living expenses are my biggest concerns.",
+      "start": 366.64,
+      "end": 371.4
+    },
+    {
+      "text": "Surprisingly, my parents were very encouraging.",
+      "start": 438.72,
+      "end": 442.6
+    },
+    {
+      "text": "It gives me confidence to try something new.",
+      "start": 442.6,
+      "end": 445.88
+    },
+    {
+      "text": "The hardest part is adapting to a new environment.",
+      "start": 513.88,
+      "end": 517.68
+    },
+    {
+      "text": "Shadowing means listening to a sentence and repeating it out loud, copying the rhythm and the sound.",
+      "start": 566.92,
+      "end": 575.12
+    },
+    {
+      "text": "Living alone helped me become more independent.",
+      "start": 720.0,
+      "end": 724.48
+    },
+    {
+      "text": "It takes time to adapt to a new environment.",
+      "start": 813.08,
+      "end": 819.4
+    }
+  ],
+  "mcq": [
+    {
+      "word": "tuition",
+      "q": "\"Tuition is the money you pay for school or university.\" What does \"tuition\" mean?",
+      "options": [
+        "學費",
+        "房租",
+        "交通費",
+        "獎學金"
+      ],
+      "answer": 0,
+      "explain": "[5:26] 影片說 tuition 是付給學校或大學的錢，即「學費」。房租（rent）、交通費（transport）屬於 living expenses；獎學金是 scholarship。"
+    },
+    {
+      "word": "independent",
+      "q": "\"Living abroad made her very independent.\" Here \"independent\" means:",
+      "options": [
+        "依賴別人的",
+        "獨立自主的",
+        "寂寞的",
+        "有錢的"
+      ],
+      "answer": 1,
+      "explain": "[4:12] independent 指不靠別人幫忙、能照顧自己，即「獨立的」。「依賴別人的」是反義詞 dependent；寂寞是 lonely。"
+    },
+    {
+      "word": "concern",
+      "q": "\"Money is my biggest concern.\" What is a \"concern\"?",
+      "options": [
+        "一場比賽",
+        "一個目標",
+        "一種擔憂",
+        "一筆收入"
+      ],
+      "answer": 2,
+      "explain": "[5:55] concern 是「擔憂、在意的事」，影片說它比 problem 更溫和成熟。目標是 goal，收入是 income。"
+    },
+    {
+      "word": "adapt",
+      "q": "\"It took time to adapt to the cold weather.\" What does \"adapt\" mean?",
+      "options": [
+        "收養",
+        "避開",
+        "抱怨",
+        "適應"
+      ],
+      "answer": 3,
+      "explain": "[7:59] adapt 是改變自己去配合新情況，即「適應」。「收養」是容易混淆的 adopt，影片 [13:16] 特別提醒不要搞混。"
+    },
+    {
+      "word": "encouraging",
+      "q": "\"My teacher is very encouraging.\" This means the teacher:",
+      "options": [
+        "給人支持和信心",
+        "很嚴格",
+        "常常生氣",
+        "很少說話"
+      ],
+      "answer": 0,
+      "explain": "[6:48] encouraging 指給予支持與信心，讓你相信自己。其他選項都與鼓勵無關。"
+    },
+    {
+      "word": "at the same time",
+      "q": "\"It's scary, but at the same time, it's exciting.\" The phrase is used to:",
+      "options": [
+        "表示時間很準時",
+        "同時表達兩種感受",
+        "表示事情已經結束",
+        "要求對方等一下"
+      ],
+      "answer": 1,
+      "explain": "[4:28] 影片說 at the same time 是同時表達兩種感受的好方法（害怕但又興奮）。不是指準時或結束。"
+    },
+    {
+      "word": "living expenses",
+      "q": "Which of these is NOT an example of \"living expenses\" in the video?",
+      "options": [
+        "food",
+        "rent",
+        "tuition",
+        "transport"
+      ],
+      "answer": 2,
+      "explain": "[5:29] 影片說 living expenses 是每天的花費：食物、房租、交通。tuition（學費）是另外提到的學校費用，所以不是生活開銷。"
+    },
+    {
+      "word": "out loud",
+      "q": "\"Repeating it out loud\" means repeating it:",
+      "options": [
+        "在心裡默念",
+        "寫在紙上",
+        "小聲地",
+        "出聲說出來"
+      ],
+      "answer": 3,
+      "explain": "[9:26] out loud 是「出聲地、大聲地」，跟讀要把句子說出來。在心裡默念正好相反。"
+    },
+    {
+      "word": "sincere",
+      "q": "\"You use it to sound open and sincere.\" What does \"sincere\" mean?",
+      "options": [
+        "真誠的",
+        "害羞的",
+        "正式的",
+        "幽默的"
+      ],
+      "answer": 0,
+      "explain": "[10:47] 影片說 honestly 讓你聽起來坦率又 sincere，即「真誠的」。害羞是 shy，正式是 formal，幽默是 funny。"
+    },
+    {
+      "word": "overuse",
+      "q": "\"Don't overuse it in one conversation or it loses its power.\" What does \"overuse\" mean?",
+      "options": [
+        "很少使用",
+        "用太多次",
+        "用錯地方",
+        "重新使用"
+      ],
+      "answer": 1,
+      "explain": "[11:03] overuse 的 over- 表示「過度」，意思是用太多次，這樣 honestly 會失去力量。「很少使用」意思相反。"
+    }
+  ],
+  "cloze": [
+    {
+      "sentence": "I think about ______ abroad a lot, but I never know how to talk about it in English.",
+      "answer": "studying",
+      "hint": "s…（讀書、留學）",
+      "explain": "study abroad 意為「出國留學」，about 後接動名詞 studying。"
+    },
+    {
+      "sentence": "Honestly, I want to improve my English and ______ a new culture.",
+      "answer": "experience",
+      "hint": "e…（體驗）",
+      "explain": "experience a new culture 是「體驗新文化」的常見搭配。"
+    },
+    {
+      "sentence": "Living alone is scary, but at the same time, it would help me become more ______.",
+      "answer": "independent",
+      "hint": "i…（獨立的）",
+      "explain": "become more independent 表示變得更獨立，拼字結尾是 -ent。"
+    },
+    {
+      "sentence": "It's scary, but at the same ______, it's exciting.",
+      "answer": "time",
+      "hint": "t…（同時）",
+      "explain": "at the same time 是固定片語，用來同時表達兩種感受。"
+    },
+    {
+      "sentence": "______ is the money you pay for school or university.",
+      "answer": "Tuition",
+      "hint": "T…（學費）",
+      "explain": "tuition 專指付給學校的學費。"
+    },
+    {
+      "sentence": "Tuition and living ______ are my biggest concerns.",
+      "answer": "expenses",
+      "hint": "e…（開銷）",
+      "explain": "living expenses 指食物、房租、交通等生活開銷，用複數。"
+    },
+    {
+      "sentence": "Money is my biggest ______.",
+      "answer": "concern",
+      "hint": "c…（擔憂）",
+      "explain": "concern 作名詞表示擔憂，比 problem 聽起來更冷靜成熟。"
+    },
+    {
+      "sentence": "Surprisingly, my parents were very ______.",
+      "answer": "encouraging",
+      "hint": "e…（給予鼓勵的）",
+      "explain": "encouraging 形容人給予支持與信心。"
+    },
+    {
+      "sentence": "The hardest part is ______ to a new environment.",
+      "answer": "adapting",
+      "hint": "a…（適應）",
+      "explain": "is 後接動名詞 adapting 作主詞補語；adapt to 意為適應某事。"
+    },
+    {
+      "sentence": "Shadowing means listening to a sentence and repeating it out ______.",
+      "answer": "loud",
+      "hint": "l…（出聲地）",
+      "explain": "out loud 是固定片語，表示把話說出聲。"
+    }
+  ],
+  "translate": [
+    {
+      "zh": "我最近一直在考慮明年出國留學。",
+      "reference": "I've been thinking about studying abroad next year.",
+      "keywords": [
+        "study abroad",
+        "I've been thinking about"
+      ]
+    },
+    {
+      "zh": "老實說，我想體驗一種新的文化。",
+      "reference": "Honestly, I want to experience a new culture.",
+      "keywords": [
+        "experience",
+        "honestly"
+      ]
+    },
+    {
+      "zh": "一個人住讓我變得更獨立。",
+      "reference": "Living alone helped me become more independent.",
+      "keywords": [
+        "independent"
+      ]
+    },
+    {
+      "zh": "這很可怕，但同時也很令人興奮。",
+      "reference": "It's scary, but at the same time, it's exciting.",
+      "keywords": [
+        "at the same time"
+      ]
+    },
+    {
+      "zh": "學費和生活開銷是我最大的擔憂。",
+      "reference": "Tuition and living expenses are my biggest concerns.",
+      "keywords": [
+        "tuition",
+        "living expenses",
+        "concern"
+      ]
+    },
+    {
+      "zh": "令人意外的是，我的父母非常支持鼓勵我。",
+      "reference": "Surprisingly, my parents were very encouraging.",
+      "keywords": [
+        "encouraging"
+      ]
+    },
+    {
+      "zh": "家人的支持會帶來很大的影響。",
+      "reference": "Family support makes a huge difference.",
+      "keywords": [
+        "make a huge difference"
+      ]
+    },
+    {
+      "zh": "適應新環境需要時間。",
+      "reference": "It takes time to adapt to a new environment.",
+      "keywords": [
+        "adapt"
+      ]
+    },
+    {
+      "zh": "把句子大聲說出來可以幫助你的發音。",
+      "reference": "Repeating sentences out loud helps your pronunciation.",
+      "keywords": [
+        "out loud"
+      ]
+    },
+    {
+      "zh": "每天說英文能提升你的流利度。",
+      "reference": "Speaking English every day can improve your fluency.",
+      "keywords": [
+        "fluency"
+      ]
+    }
+  ]
+}

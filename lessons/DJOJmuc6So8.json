@@ -1,0 +1,461 @@
+{
+  "videoId": "DJOJmuc6So8",
+  "title": "【🎬沉浸式英文動畫】✈️聽懂美食英文｜🍢形容味道與口感・問口味・和陌生人聊美食｜🍽️出國盡情嚐美食｜🌱A1–A2 初級英文｜💡不用背，多聽就會用｜🎧聽力口說練習｜後段逐句跟讀｜🧳出國必備英文聽力口說",
+  "level": "B1–B2",
+  "article": "In this video, two friends visit Riverside International Food Market, a busy place filled with street food from around the world. Their first stop is a popular stall where the cooks are grilling chicken skewers over charcoal. After waiting in a long line, they ask which flavor is the most popular. The seller explains that all the sauces are homemade and that there are three flavors: garlic herb, spicy, and honey garlic. The friends decide to take two of each.\n\nNext, they buy fish and chips. The fish is cod, crispy on the outside and tender inside. They order a regular size for twelve dollars, ask for just a little vinegar, and get the tartar sauce on the side.\n\nWhen they finally find a table, they dig in. The garlic herb chicken is savory and juicy, with a light smoky flavor from the charcoal. The spicy one has a little heat but still lets you taste the chicken, and the honey garlic is sweet and savory with a slightly sticky sauce. One friend likes the honey garlic most, while the other still prefers the garlic herb.\n\nBecause the market is so crowded, a woman asks to share their table, and they start chatting about food. She is eating tteokbokki, a Korean rice cake dish. As a Korean, she is used to spicy food, but she thinks this one is just okay. Good tteokbokki, she explains, should be soft and chewy, with a sauce thick enough to coat the rice cakes. Her friend then arrives with soup dumplings, which have thin wrappers and plenty of hot broth inside. Since they sell out fast, the two friends decide to go and get some right away.\n\nAt the end, the host reminds viewers that knowing food words makes it easier to order with confidence, and that a simple question like \"Is it good?\" can start a conversation with someone new.",
+  "summary_zh": [
+    "兩位朋友逛國際美食市集，依序買了炭烤雞肉串（三種口味）和炸魚薯條。",
+    "點餐常用句：Which one is the most popular?、What flavors do you have?、Can I get it on the side?",
+    "形容口感與味道的字很實用：crispy（酥脆）、tender（軟嫩）、chewy（有嚼勁）、savory（鹹香）、smoky（煙燻味）。",
+    "和併桌的陌生人聊起韓式年糕與湯包，可以用 Is it very spicy?、What makes it so good? 開啟話題。",
+    "影片後段（約 7 分鐘起）是逐句跟讀練習，每句重複 2–3 次。"
+  ],
+  "vocab": [
+    {
+      "word": "stall",
+      "pos": "n.",
+      "kk": "[stɔl]",
+      "zh": "攤位、攤子",
+      "quote": "That stall must be popular.",
+      "time": 31.27,
+      "example": "There's a small noodle stall at the corner of the night market."
+    },
+    {
+      "word": "skewer",
+      "pos": "n.",
+      "kk": "[ˋskjuɚ]",
+      "zh": "串燒；烤肉串（的竹籤）",
+      "quote": "They're grilling chicken skewers over charcoal.",
+      "time": 34.21,
+      "example": "We ordered ten pork skewers and two bowls of rice."
+    },
+    {
+      "word": "homemade",
+      "pos": "adj.",
+      "kk": "[ˋhomˋmed]",
+      "zh": "自製的、手工做的",
+      "quote": "All our sauces are homemade.",
+      "time": 60.41,
+      "example": "The café is famous for its homemade apple pie."
+    },
+    {
+      "word": "crispy",
+      "pos": "adj.",
+      "kk": "[ˋkrɪspɪ]",
+      "zh": "酥脆的",
+      "quote": "It's crispy on the outside and tender inside.",
+      "time": 103.1,
+      "example": "I like my fries extra crispy."
+    },
+    {
+      "word": "tender",
+      "pos": "adj.",
+      "kk": "[ˋtɛndɚ]",
+      "zh": "（肉）軟嫩的",
+      "quote": "It's savory, juicy, and really tender.",
+      "time": 159.14,
+      "example": "The beef was so tender that I could cut it with a spoon."
+    },
+    {
+      "word": "give it a try",
+      "pos": "phrase",
+      "kk": "[gɪv ɪt ə traɪ]",
+      "zh": "試試看",
+      "quote": "Want to give it a try?",
+      "time": 107.74,
+      "example": "I've never had stinky tofu, but I'll give it a try."
+    },
+    {
+      "word": "on the side",
+      "pos": "phrase",
+      "kk": "[ɑn ðə saɪd]",
+      "zh": "（醬料等）另外放、放旁邊",
+      "quote": "Can I get it on the side?",
+      "time": 138.54,
+      "example": "Could I have the dressing on the side, please?"
+    },
+    {
+      "word": "dig in",
+      "pos": "phr. v.",
+      "kk": "[dɪg ɪn]",
+      "zh": "開動、大口吃起來",
+      "quote": "Now we can dig in.",
+      "time": 148.64,
+      "example": "Dinner's ready, everyone. Dig in!"
+    },
+    {
+      "word": "savory",
+      "pos": "adj.",
+      "kk": "[ˋsevərɪ]",
+      "zh": "鹹香的、鮮味的（非甜的）",
+      "quote": "It's sweet and savory, with a slightly sticky sauce.",
+      "time": 201.08,
+      "example": "I prefer savory snacks like chips to sweet ones like cookies."
+    },
+    {
+      "word": "crowded",
+      "pos": "adj.",
+      "kk": "[ˋkraʊdɪd]",
+      "zh": "擁擠的",
+      "quote": "It's really crowded today.",
+      "time": 234.81,
+      "example": "The train is always crowded during rush hour."
+    },
+    {
+      "word": "worth the wait",
+      "pos": "phrase",
+      "kk": "[wɝθ ðə wet]",
+      "zh": "值得等待",
+      "quote": "Were they worth the wait?",
+      "time": 262.23,
+      "example": "We lined up for an hour, but the ramen was worth the wait."
+    },
+    {
+      "word": "be used to",
+      "pos": "phrase",
+      "kk": "[bi just tu]",
+      "zh": "習慣於（後接名詞或 V-ing）",
+      "quote": "I'm Korean, so I'm used to spicy food.",
+      "time": 278.91,
+      "example": "I'm used to getting up early for work."
+    },
+    {
+      "word": "chewy",
+      "pos": "adj.",
+      "kk": "[ˋtʃuɪ]",
+      "zh": "有嚼勁的、Q 的",
+      "quote": "The rice cakes should be soft and chewy, and the sauce should be thick enough to coat them.",
+      "time": 295.73,
+      "example": "Taiwanese bubble tea pearls are soft and chewy."
+    },
+    {
+      "word": "broth",
+      "pos": "n.",
+      "kk": "[brɔθ]",
+      "zh": "湯、高湯、湯汁",
+      "quote": "The wrappers are thin, and there's plenty of hot broth inside.",
+      "time": 323.76,
+      "example": "This beef noodle soup has a rich, flavorful broth."
+    },
+    {
+      "word": "sell out",
+      "pos": "phr. v.",
+      "kk": "[sɛl aʊt]",
+      "zh": "賣完、售罄",
+      "quote": "They sell out fast.",
+      "time": 339.7,
+      "example": "The concert tickets sold out in ten minutes."
+    }
+  ],
+  "shadowing": [
+    {
+      "text": "They're grilling chicken skewers over charcoal.",
+      "start": 34.21,
+      "end": 38.63
+    },
+    {
+      "text": "All our sauces are homemade.",
+      "start": 60.41,
+      "end": 63.23
+    },
+    {
+      "text": "It's crispy on the outside and tender inside.",
+      "start": 103.1,
+      "end": 107.74
+    },
+    {
+      "text": "Can I get it on the side?",
+      "start": 138.54,
+      "end": 140.3
+    },
+    {
+      "text": "It's savory, juicy, and really tender.",
+      "start": 159.14,
+      "end": 163.86
+    },
+    {
+      "text": "It has a little heat, but it isn't too spicy.",
+      "start": 178.74,
+      "end": 190.14
+    },
+    {
+      "text": "Were they worth the wait?",
+      "start": 262.23,
+      "end": 263.95
+    },
+    {
+      "text": "I'm Korean, so I'm used to spicy food.",
+      "start": 278.91,
+      "end": 284.15
+    },
+    {
+      "text": "The rice cakes should be soft and chewy, and the sauce should be thick enough to coat them.",
+      "start": 295.73,
+      "end": 303.37
+    },
+    {
+      "text": "The wrappers are thin, and there's plenty of hot broth inside.",
+      "start": 323.76,
+      "end": 328.68
+    }
+  ],
+  "mcq": [
+    {
+      "word": "stall",
+      "q": "\"Look at that line! That stall must be popular.\" 這裡的 stall 是什麼意思？",
+      "options": [
+        "餐廳包廂",
+        "攤位",
+        "排隊的隊伍",
+        "停車位"
+      ],
+      "answer": 1,
+      "explain": "stall 是市集、夜市裡的小攤子。他們在 food market 看到一個大排長龍的攤位，所以猜它很受歡迎。"
+    },
+    {
+      "word": "homemade",
+      "q": "\"All our sauces are homemade.\" homemade 最接近哪個意思？",
+      "options": [
+        "從國外進口的",
+        "在家裡吃的",
+        "店家自己做的",
+        "免費附贈的"
+      ],
+      "answer": 2,
+      "explain": "homemade = home + made，字面是「在家做的」，用在店家時指「自製、手工做的」，不是買現成的。"
+    },
+    {
+      "word": "crispy",
+      "q": "炸魚 \"crispy on the outside\"，外層是什麼口感？",
+      "options": [
+        "酥脆的",
+        "黏黏的",
+        "軟爛的",
+        "油膩的"
+      ],
+      "answer": 0,
+      "explain": "crispy 形容炸物或烤物外皮咬下去脆脆的。sticky 才是黏的，soggy 是受潮變軟。"
+    },
+    {
+      "word": "tender",
+      "q": "\"It's savory, juicy, and really tender.\" 形容雞肉 tender，意思是？",
+      "options": [
+        "很嫩、好咬",
+        "很辣",
+        "很乾",
+        "很硬"
+      ],
+      "answer": 0,
+      "explain": "tender 用在肉類表示軟嫩、容易咀嚼；反義是 tough（老、硬）。"
+    },
+    {
+      "word": "give it a try",
+      "q": "老闆問 \"Want to give it a try?\"，他是在問什麼？",
+      "options": [
+        "要不要幫忙？",
+        "要不要試試看？",
+        "要不要打包？",
+        "要不要排隊？"
+      ],
+      "answer": 1,
+      "explain": "give it a try = try it，邀請對方嘗試。這裡老闆推薦炸魚，問客人要不要來一份試試。"
+    },
+    {
+      "word": "on the side",
+      "q": "\"Can I get it on the side?\" 客人希望塔塔醬怎麼處理？",
+      "options": [
+        "淋在魚上",
+        "多加一點",
+        "另外放旁邊",
+        "不要加"
+      ],
+      "answer": 2,
+      "explain": "on the side 指醬料或配菜另外裝、放在旁邊，自己決定要沾多少。不要加會說 without / no tartar sauce。"
+    },
+    {
+      "word": "dig in",
+      "q": "\"Finally, we found a table. Now we can dig in.\" dig in 在這裡是？",
+      "options": [
+        "開始挖土",
+        "開始吃",
+        "開始排隊",
+        "開始點餐"
+      ],
+      "answer": 1,
+      "explain": "dig in 字面是「挖進去」，口語指開動、大口吃起來，常用在食物上桌時。"
+    },
+    {
+      "word": "savory",
+      "q": "\"It's sweet and savory.\" savory 是哪一種味道？",
+      "options": [
+        "酸的",
+        "苦的",
+        "鹹香、有鮮味的",
+        "清淡無味的"
+      ],
+      "answer": 2,
+      "explain": "savory 指鹹的、有鮮味的，和 sweet（甜）相對。sweet and savory 就是「甜鹹」口味。"
+    },
+    {
+      "word": "worth the wait",
+      "q": "\"Were they worth the wait?\" 對方想知道什麼？",
+      "options": [
+        "要等多久",
+        "排隊值不值得",
+        "價錢多少",
+        "還有沒有賣"
+      ],
+      "answer": 1,
+      "explain": "worth the wait = 值得等。對方聽說雞肉串要排很久，所以問「排那麼久，好吃嗎、值得嗎？」"
+    },
+    {
+      "word": "sell out",
+      "q": "\"You should go soon. They sell out fast.\" 為什麼要快點去？",
+      "options": [
+        "很快就賣完",
+        "很快就打烊",
+        "很快就涼掉",
+        "很快就漲價"
+      ],
+      "answer": 0,
+      "explain": "sell out = 全部賣完。湯包很搶手，晚去就買不到了。"
+    }
+  ],
+  "cloze": [
+    {
+      "sentence": "They're grilling chicken ______ over charcoal.",
+      "answer": "skewers",
+      "hint": "s…（串燒，複數）",
+      "explain": "skewer 是串燒、烤肉串，這裡一次烤很多串，所以用複數 skewers。"
+    },
+    {
+      "sentence": "The rice cakes should be soft and ______.",
+      "answer": "chewy",
+      "hint": "c…（有嚼勁的）",
+      "explain": "chewy 形容需要嚼、Q 彈的口感，正是韓式年糕應有的口感。"
+    },
+    {
+      "sentence": "The wrappers are thin, and there's plenty of hot ______ inside.",
+      "answer": "broth",
+      "hint": "b…（湯汁）",
+      "explain": "broth 是湯、高湯。湯包的特色就是皮薄、裡面有很多熱湯。"
+    },
+    {
+      "sentence": "It's really ______ today. We were lucky to find a table.",
+      "answer": "crowded",
+      "hint": "c…（擁擠的）",
+      "explain": "crowded 表示人很多、很擠，所以後面說能找到位子很幸運。"
+    },
+    {
+      "sentence": "I'm Korean, so I'm ______ spicy food.",
+      "answer": "used to",
+      "hint": "u… t…（習慣於）",
+      "explain": "be used to + 名詞 / V-ing = 習慣於。不要和 used to + 原形動詞（過去常常）混淆。"
+    },
+    {
+      "sentence": "You should go soon. They ______ fast.",
+      "answer": "sell out",
+      "hint": "s… o…（賣完）",
+      "explain": "sell out 是賣光。主詞 They 是複數，用原形 sell。"
+    },
+    {
+      "sentence": "Any tartar sauce? — That'd be great. Can I get it ______?",
+      "answer": "on the side",
+      "hint": "o… t… s…（另外放）",
+      "explain": "on the side = 醬料另外裝，不直接淋上去。"
+    },
+    {
+      "sentence": "It's crispy on the outside and ______ inside.",
+      "answer": "tender",
+      "hint": "t…（軟嫩的）",
+      "explain": "外酥內嫩：crispy on the outside, tender inside，tender 形容肉或魚肉軟嫩。"
+    },
+    {
+      "sentence": "That line was really long. Were they ______?",
+      "answer": "worth the wait",
+      "hint": "w… t… w…（值得等）",
+      "explain": "worth the wait 用來問或說「排隊等候值得」。"
+    },
+    {
+      "sentence": "All our sauces are ______.",
+      "answer": "homemade",
+      "hint": "h…（自製的）",
+      "explain": "homemade 表示店家自己做的醬料，常被拿來強調品質。"
+    }
+  ],
+  "translate": [
+    {
+      "zh": "那個攤位一定很受歡迎，排隊的人好多。",
+      "reference": "That stall must be popular. The line is so long.",
+      "keywords": [
+        "stall"
+      ]
+    },
+    {
+      "zh": "這個麵很有嚼勁，湯頭也很鹹香。",
+      "reference": "The noodles are chewy, and the broth is really savory.",
+      "keywords": [
+        "chewy",
+        "broth",
+        "savory"
+      ]
+    },
+    {
+      "zh": "這塊魚外皮酥脆，裡面很軟嫩。",
+      "reference": "This fish is crispy on the outside and tender inside.",
+      "keywords": [
+        "crispy",
+        "tender"
+      ]
+    },
+    {
+      "zh": "你要不要試試看這道韓式年糕？",
+      "reference": "Do you want to give this tteokbokki a try?",
+      "keywords": [
+        "give it a try"
+      ]
+    },
+    {
+      "zh": "醬汁可以另外放嗎？",
+      "reference": "Can I get the sauce on the side?",
+      "keywords": [
+        "on the side"
+      ]
+    },
+    {
+      "zh": "食物來了，我們開動吧！",
+      "reference": "The food is here. Let's dig in!",
+      "keywords": [
+        "dig in"
+      ]
+    },
+    {
+      "zh": "今天夜市好擠，我們很幸運找到位子。",
+      "reference": "The night market is really crowded today. We were lucky to find a seat.",
+      "keywords": [
+        "crowded"
+      ]
+    },
+    {
+      "zh": "我們排了半小時，但很值得。",
+      "reference": "We waited in line for half an hour, but it was worth the wait.",
+      "keywords": [
+        "worth the wait"
+      ]
+    },
+    {
+      "zh": "我在台灣住了很多年，所以已經習慣吃辣了。",
+      "reference": "I've lived in Taiwan for many years, so I'm used to spicy food.",
+      "keywords": [
+        "be used to"
+      ]
+    },
+    {
+      "zh": "這家的湯包很快就賣完，我們早點去吧。",
+      "reference": "Their soup dumplings sell out fast, so let's go early.",
+      "keywords": [
+        "sell out"
+      ]
+    }
+  ]
+}

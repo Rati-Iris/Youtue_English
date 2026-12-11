@@ -1,0 +1,459 @@
+{
+  "videoId": "9G99y_Wvva0",
+  "title": "【中英字幕】1人對23位參議員｜黃仁勳參院聽證會 3 小時【精華】必看6段最煎熬提問！「我現在會是更好的CEO」 ｜ 造雨俠",
+  "level": "B2–C1",
+  "article": "This video is presented as highlights from a long U.S. Senate hearing in which Nvidia's CEO, Jensen Huang, answers questions from senators. In his opening statement, he describes his immigrant background and says Nvidia is proud to be the world leader in advanced computing. He also lists principles for American AI leadership and argues that open models are important because they allow researchers to examine and improve AI.\n\nMany senators focus on China. Asked whether the U.S. is in an AI race, he answers that it is an AI competition. He argues that selling chips around the world actually lowers costs at home, because \"the higher the volume, the lower the amortized cost.\" If America decouples from China, he warns, it would immediately concede a large share of the world market.\n\nAnother topic is chip smuggling. When asked whether smuggling is taking place, he answers, \"Regretfully, I do,\" and explains that the supply chain is complicated and vast, so chips can be diverted far from Nvidia's direct customers. One senator points out that a sentence saying Nvidia complied with all U.S. export controls was missing from his statement, and he denies that the company broke the law.\n\nSenators also question corporate governance. Noting that he has more than sixty direct reports, one senator asks about succession planning and calls the situation a significant governance shortfall. He replies that the flat structure gives the company a deep bench of leaders who can work largely autonomously.\n\nNot every senator is convinced. One tells him he has no credibility, that further investigation is warranted, and that they need to get to the bottom of the issue. At the end of the video, he says he has come to deeply internalize Nvidia's role in geopolitics, describes new compliance and security roles, and insists he is a better CEO than before.",
+  "summary_zh": [
+    "影片標示為黃仁勳出席美國參議院聽證會的精華剪輯，內容的真實性未經查證，練習以英文用語為主。",
+    "AI 與中國：他認為美中是 AI competition（競爭）而非戰爭，並主張賣晶片到全球能壓低成本（the higher the volume, the lower the amortized cost）。",
+    "晶片走私：他承認走私確實存在，並說供應鏈（supply chain）複雜又龐大，晶片可能在客戶的客戶手上被轉運。",
+    "公司治理：參議員質疑 60 多位直屬部屬、接班計畫（succession planning）不足；他回應扁平組織讓公司有深厚的人才梯隊（deep bench）。",
+    "聽證會常用語：comply with、export controls、warranted、credibility、get to the bottom of、in jeopardy。"
+  ],
+  "vocab": [
+    {
+      "word": "comply with",
+      "pos": "phr. v.",
+      "kk": "[kəmˋplaɪ wɪð]",
+      "zh": "遵守（法規、規定）",
+      "quote": "Nvidia complied with all US export controls.",
+      "time": 666.4,
+      "example": "All employees must comply with the new safety rules."
+    },
+    {
+      "word": "export control",
+      "pos": "n.",
+      "kk": "[ˋɛksport kənˋtrol]",
+      "zh": "出口管制",
+      "quote": "building an intelligence organization to partner with the United States in the area of export control",
+      "time": 2277.0,
+      "example": "New export controls make it harder to sell advanced chips overseas."
+    },
+    {
+      "word": "smuggling",
+      "pos": "n.",
+      "kk": "[ˋsmʌglɪŋ]",
+      "zh": "走私",
+      "quote": "Do you believe me or someone else that chip smuggling is taking place?",
+      "time": 368.6,
+      "example": "Police arrested three men for drug smuggling at the airport."
+    },
+    {
+      "word": "supply chain",
+      "pos": "n.",
+      "kk": "[səˋplaɪ tʃen]",
+      "zh": "供應鏈",
+      "quote": "That supply chain is complicated and vast.",
+      "time": 402.9,
+      "example": "The pandemic caused serious problems in global supply chains."
+    },
+    {
+      "word": "decouple",
+      "pos": "v.",
+      "kk": "[diˋkʌpḷ]",
+      "zh": "（經濟上）脫鉤、切斷關聯",
+      "quote": "When you decouple against something, a country like China, we immediately concede 40, 50, 60% of the world to China.",
+      "time": 312.0,
+      "example": "Some experts say it is impossible to fully decouple the two economies."
+    },
+    {
+      "word": "amortized cost",
+      "pos": "n.",
+      "kk": "[ˋæmɚˏtaɪzd kɔst]",
+      "zh": "攤提成本、分攤後的成本",
+      "quote": "because the higher the volume, the lower the amortized cost.",
+      "time": 248.5,
+      "example": "Producing more units brings down the amortized cost of the factory."
+    },
+    {
+      "word": "get to the bottom of",
+      "pos": "phrase",
+      "kk": "[gɛt tə ðə ˋbɑtəm ɑv]",
+      "zh": "查個水落石出、追究到底",
+      "quote": "We need to get to the bottom of this.",
+      "time": 1885.9,
+      "example": "The manager promised to get to the bottom of the missing money."
+    },
+    {
+      "word": "warranted",
+      "pos": "adj.",
+      "kk": "[ˋwɔrəntɪd]",
+      "zh": "有正當理由的、必要的",
+      "quote": "Further investigation is warranted.",
+      "time": 1884.0,
+      "example": "Given the test results, a second opinion is warranted."
+    },
+    {
+      "word": "credibility",
+      "pos": "n.",
+      "kk": "[ˏkrɛdəˋbɪlətɪ]",
+      "zh": "可信度、公信力",
+      "quote": "I got to tell you, you don't have credibility here.",
+      "time": 1880.2,
+      "example": "The company lost credibility after hiding the problem."
+    },
+    {
+      "word": "succession planning",
+      "pos": "n.",
+      "kk": "[səkˋsɛʃən ˋplænɪŋ]",
+      "zh": "接班計畫",
+      "quote": "one of the top jobs of a board of directors: succession planning.",
+      "time": 1493.4,
+      "example": "Good succession planning prepares a company for a leader's sudden departure."
+    },
+    {
+      "word": "irreplaceable",
+      "pos": "adj.",
+      "kk": "[ˏɪrɪˋplesəbḷ]",
+      "zh": "無可取代的",
+      "quote": "Do you believe any of your subordinates are irreplaceable?",
+      "time": 1636.3,
+      "example": "Nobody in a healthy team should be irreplaceable."
+    },
+    {
+      "word": "governance",
+      "pos": "n.",
+      "kk": "[ˋgʌvɚnəns]",
+      "zh": "（公司）治理",
+      "quote": "What are you going to do about what I would call a significant governance shortfall?",
+      "time": 1369.4,
+      "example": "Investors care about strong corporate governance."
+    },
+    {
+      "word": "in jeopardy",
+      "pos": "phrase",
+      "kk": "[ɪn ˋdʒɛpɚdɪ]",
+      "zh": "處於危險之中、岌岌可危",
+      "quote": "that you never put the security of the United States of America in jeopardy",
+      "time": 2188.0,
+      "example": "The storm put the whole harvest in jeopardy."
+    },
+    {
+      "word": "deep bench",
+      "pos": "n.",
+      "kk": "[dip bɛntʃ]",
+      "zh": "深厚的人才梯隊（後備人才多）",
+      "quote": "So, we create the conditions where the board has a deep bench of world leaders that have the ability to work largely autonomously.",
+      "time": 1463.7,
+      "example": "The team has a deep bench, so injuries don't hurt them much."
+    },
+    {
+      "word": "internalize",
+      "pos": "v.",
+      "kk": "[ɪnˋtɝnḷˏaɪz]",
+      "zh": "內化、深刻體認",
+      "quote": "In the last several years, I've come to deeply internalize our position in geopolitics.",
+      "time": 1739.1,
+      "example": "It takes time to internalize a new company culture."
+    }
+  ],
+  "shadowing": [
+    {
+      "text": "We are proud to be the world leader in advanced computing technologies.",
+      "start": 71.9,
+      "end": 76.0
+    },
+    {
+      "text": "Third, open models are important.",
+      "start": 106.4,
+      "end": 108.8
+    },
+    {
+      "text": "Are we in an AI race with China? Well, I think we are in an AI competition.",
+      "start": 141.3,
+      "end": 152.1
+    },
+    {
+      "text": "Because the higher the volume, the lower the amortized cost.",
+      "start": 248.5,
+      "end": 252.7
+    },
+    {
+      "text": "Nvidia is firmly committed to sharing information.",
+      "start": 344.7,
+      "end": 349.2
+    },
+    {
+      "text": "That supply chain is complicated and vast.",
+      "start": 402.9,
+      "end": 406.4
+    },
+    {
+      "text": "I got to tell you, you don't have credibility here.",
+      "start": 1880.2,
+      "end": 1884.0
+    },
+    {
+      "text": "Further investigation is warranted. We need to get to the bottom of this.",
+      "start": 1884.0,
+      "end": 1890.2
+    },
+    {
+      "text": "In the last several years, I've come to deeply internalize our position in geopolitics.",
+      "start": 1739.1,
+      "end": 1746.9
+    },
+    {
+      "text": "I'm a better CEO going forward than I was before.",
+      "start": 2326.6,
+      "end": 2334.1
+    }
+  ],
+  "mcq": [
+    {
+      "word": "comply with",
+      "q": "\"Nvidia complied with all US export controls.\" complied with 是什麼意思？",
+      "options": [
+        "抱怨",
+        "遵守",
+        "修改",
+        "逃避"
+      ],
+      "answer": 1,
+      "explain": "comply with + 規定/法律 = 遵守。名詞是 compliance（合規），聽證會裡的 compliance officer 就是法遵長。"
+    },
+    {
+      "word": "smuggling",
+      "q": "\"chip smuggling is taking place\" 指的是什麼？",
+      "options": [
+        "晶片短缺",
+        "晶片降價",
+        "晶片被走私",
+        "晶片被回收"
+      ],
+      "answer": 2,
+      "explain": "smuggle 是走私（非法運送貨物進出國境），smuggling 是名詞。參議員在問晶片是否被非法運進中國。"
+    },
+    {
+      "word": "supply chain",
+      "q": "\"That supply chain is complicated and vast.\" supply chain 是？",
+      "options": [
+        "連鎖店",
+        "供應鏈",
+        "生產線",
+        "銷售通路的廣告"
+      ],
+      "answer": 1,
+      "explain": "supply chain 指從原料、製造、組裝到送達客戶的整個流程。他用它解釋為什麼晶片可能在下游被轉手。"
+    },
+    {
+      "word": "decouple",
+      "q": "\"When you decouple against something, a country like China...\" decouple 在國際經濟中指？",
+      "options": [
+        "結盟",
+        "脫鉤、切斷經濟往來",
+        "簽訂合約",
+        "提高關稅"
+      ],
+      "answer": 1,
+      "explain": "decouple 字面是「把連在一起的東西分開」，在國際經濟中指兩國減少或切斷彼此的貿易與技術依賴，也就是「脫鉤」。提高關稅只是手段之一。"
+    },
+    {
+      "word": "amortized cost",
+      "q": "\"the higher the volume, the lower the amortized cost\" 這句的意思最接近？",
+      "options": [
+        "量越大，分攤到每件的成本越低",
+        "量越大，總成本越低",
+        "價格越高，利潤越高",
+        "銷量越高，稅越低"
+      ],
+      "answer": 0,
+      "explain": "amortized cost 是把研發、設備等固定成本平均分攤到每件產品上的成本。賣得越多，每件分攤到的就越少，但總成本不會變低。"
+    },
+    {
+      "word": "warranted",
+      "q": "\"Further investigation is warranted.\" warranted 表示？",
+      "options": [
+        "已經完成的",
+        "被禁止的",
+        "有必要、有正當理由的",
+        "有保固的"
+      ],
+      "answer": 2,
+      "explain": "warranted 是「有正當理由的、應該做的」。warranty 才是保固，別搞混。"
+    },
+    {
+      "word": "credibility",
+      "q": "\"You don't have credibility here.\" 參議員是在說他？",
+      "options": [
+        "沒有權限",
+        "沒有經驗",
+        "沒有時間",
+        "沒有可信度"
+      ],
+      "answer": 3,
+      "explain": "credibility = 可信度。後面接著說 I don't believe a single word that you say，意思一致。"
+    },
+    {
+      "word": "succession planning",
+      "q": "董事會的 \"succession planning\" 指的是？",
+      "options": [
+        "併購計畫",
+        "財務預算",
+        "接班人計畫",
+        "員工訓練"
+      ],
+      "answer": 2,
+      "explain": "succession 是「接續、繼任」，succession planning 是規劃執行長等關鍵職位由誰、如何接班。"
+    },
+    {
+      "word": "irreplaceable",
+      "q": "\"Are your subordinates irreplaceable?\" irreplaceable 是？",
+      "options": [
+        "無可取代的",
+        "可以隨時換掉的",
+        "不可靠的",
+        "表現普通的"
+      ],
+      "answer": 0,
+      "explain": "ir-（不）+ replace（取代）+ -able（可以）= 無法被取代的。"
+    },
+    {
+      "word": "in jeopardy",
+      "q": "\"never put the security of the United States in jeopardy\" in jeopardy 意思是？",
+      "options": [
+        "受到保護",
+        "陷入危險",
+        "被公開",
+        "被調查"
+      ],
+      "answer": 1,
+      "explain": "in jeopardy = in danger，處於危險、可能受損的狀態。put something in jeopardy 是「使……陷入危險」。"
+    }
+  ],
+  "cloze": [
+    {
+      "sentence": "We need to ______ this. This is a very serious national security issue.",
+      "answer": "get to the bottom of",
+      "hint": "g… t… t… b… o…（查個水落石出）",
+      "explain": "get to the bottom of + 事情 = 追查到底、找出真相。"
+    },
+    {
+      "sentence": "What are you going to do about what I would call a significant ______ shortfall?",
+      "answer": "governance",
+      "hint": "g…（公司治理）",
+      "explain": "governance shortfall = 治理上的缺失，指公司管理結構不足。"
+    },
+    {
+      "sentence": "The board has a ______ of world leaders that have the ability to work largely autonomously.",
+      "answer": "deep bench",
+      "hint": "d… b…（深厚的人才梯隊）",
+      "explain": "deep bench 原指運動隊伍板凳很深、替補球員多，引申為後備人才充足。"
+    },
+    {
+      "sentence": "I've come to deeply ______ our position in geopolitics.",
+      "answer": "internalize",
+      "hint": "i…（內化）",
+      "explain": "internalize 指把觀念真正吸收、變成自己的想法，不只是知道而已。"
+    },
+    {
+      "sentence": "That ______ is complicated and vast.",
+      "answer": "supply chain",
+      "hint": "s… c…（供應鏈）",
+      "explain": "supply chain 供應鏈，後面形容它複雜又龐大，所以難以追蹤每顆晶片。"
+    },
+    {
+      "sentence": "Do you believe that chip ______ is taking place?",
+      "answer": "smuggling",
+      "hint": "s…（走私）",
+      "explain": "chip smuggling = 晶片走私。take place 是發生。"
+    },
+    {
+      "sentence": "You specifically said Nvidia ______ with all US export control laws.",
+      "answer": "complied",
+      "hint": "c…（遵守，過去式）",
+      "explain": "comply with 的過去式 complied with，表示過去聲稱公司遵守了出口管制法規。"
+    },
+    {
+      "sentence": "Do you believe any of your subordinates are ______?",
+      "answer": "irreplaceable",
+      "hint": "i…（無可取代的）",
+      "explain": "irreplaceable 無可取代的，參議員在問公司是否過度依賴特定人物。"
+    },
+    {
+      "sentence": "I got to tell you, you don't have ______ here.",
+      "answer": "credibility",
+      "hint": "c…（可信度）",
+      "explain": "credibility 可信度、公信力；形容詞是 credible。"
+    },
+    {
+      "sentence": "Further investigation is ______.",
+      "answer": "warranted",
+      "hint": "w…（有必要的）",
+      "explain": "be warranted = 有正當理由、應該進行。"
+    }
+  ],
+  "translate": [
+    {
+      "zh": "所有供應商都必須遵守我們的品質標準。",
+      "reference": "All suppliers must comply with our quality standards.",
+      "keywords": [
+        "comply with"
+      ]
+    },
+    {
+      "zh": "新的出口管制讓這家公司很難把產品賣到海外。",
+      "reference": "The new export controls make it hard for the company to sell its products overseas.",
+      "keywords": [
+        "export control"
+      ]
+    },
+    {
+      "zh": "疫情期間，全球供應鏈出現了嚴重問題。",
+      "reference": "During the pandemic, global supply chains had serious problems.",
+      "keywords": [
+        "supply chain"
+      ]
+    },
+    {
+      "zh": "產量越大，每件產品分攤到的成本就越低。",
+      "reference": "The higher the volume, the lower the amortized cost of each product.",
+      "keywords": [
+        "amortized cost"
+      ]
+    },
+    {
+      "zh": "經理承諾會把遺失的資料查個水落石出。",
+      "reference": "The manager promised to get to the bottom of the missing data.",
+      "keywords": [
+        "get to the bottom of"
+      ]
+    },
+    {
+      "zh": "根據這些結果，進一步的檢查是有必要的。",
+      "reference": "Based on these results, further testing is warranted.",
+      "keywords": [
+        "warranted"
+      ]
+    },
+    {
+      "zh": "這家公司隱瞞問題之後，就失去了公信力。",
+      "reference": "The company lost its credibility after hiding the problem.",
+      "keywords": [
+        "credibility"
+      ]
+    },
+    {
+      "zh": "好的接班計畫能讓公司在執行長突然離職時繼續運作。",
+      "reference": "Good succession planning keeps a company running if the CEO suddenly leaves.",
+      "keywords": [
+        "succession planning"
+      ]
+    },
+    {
+      "zh": "沒有人是無可取代的，所以我們要培養後備人才。",
+      "reference": "No one is irreplaceable, so we need to build a deep bench of talent.",
+      "keywords": [
+        "irreplaceable",
+        "deep bench"
+      ]
+    },
+    {
+      "zh": "一個小小的資安漏洞就可能讓整家公司陷入危險。",
+      "reference": "A small security flaw could put the whole company in jeopardy.",
+      "keywords": [
+        "in jeopardy"
+      ]
+    }
+  ]
+}

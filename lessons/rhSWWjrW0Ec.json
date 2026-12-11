@@ -1,0 +1,460 @@
+{
+  "videoId": "rhSWWjrW0Ec",
+  "title": "✈️【旅遊英語系列07】🏨飯店入住全流程｜62句精選必備短句｜✅從Check-in到退房一次學會｜⚡零基礎入門｜徹底學好旅行英文｜不必背反覆聽就會用｜出國情境實用指南｜英文聽力訓練｜口說訓練",
+  "level": "B1–B2",
+  "article": "Staying in a hotel abroad can feel stressful, but most conversations follow a simple pattern. This video walks through the whole process, from arriving at the front desk to leaving on the last day.\n\nFirst, you ask if there are any rooms available. The receptionist will ask what type of room you prefer, such as a double room. It is smart to ask about the price per night and whether breakfast is included. If you booked earlier, simply say that the reservation is under your name, and show your passport. Then you will get your room number and your key.\n\nSometimes the room is not what you hoped for. Maybe it is smaller than you expected. You can politely ask to change to a room with a view. The hotel may agree, but there is often an extra charge for the upgrade, for example thirty dollars more per night.\n\nDuring your stay, you may need help. You can ask for an extra pillow or a blanket. If the air conditioner stops working or there is no hot water, the staff will send maintenance right away. Many hotels offer complimentary Wi-Fi, and the password is often on the key card holder.\n\nHotels also have useful services. You can ask when breakfast is served, whether there is a gym or a pool, and if the spa needs to be booked in advance. The staff can arrange a wake-up call, take your room service order, or call you a taxi. For laundry, you usually just fill out a form in your room. If you enjoy your trip, you can ask to extend your stay, and the staff will check availability.\n\nFinally, at checkout, you return your key, ask for the bill, and check the details carefully. You can request a late checkout or leave your luggage at the hotel before you go to the airport.",
+  "summary_zh": [
+    "這部影片按照入住飯店的流程，介紹從詢問空房、訂房、出示護照到拿房卡的常用句子。",
+    "若對房間不滿意，可以要求換到有景觀的房間，但升級通常需要額外付費。",
+    "住宿期間可以要求加枕頭、毯子，或回報冷氣故障、沒有熱水等問題，飯店會立刻派人處理。",
+    "影片也介紹了詢問早餐時間、健身房、泳池、水療、叫醒服務、客房服務、洗衣和叫計程車等設施與服務的說法。",
+    "最後說明退房時歸還鑰匙、索取帳單、延遲退房及寄放行李等用語。"
+  ],
+  "vocab": [
+    {
+      "word": "available",
+      "pos": "adj.",
+      "kk": "[əˈveləbḷ]",
+      "zh": "可用的；有空的",
+      "quote": "Do you have any rooms available?",
+      "time": 15.52,
+      "example": "Are there any seats available on the morning train?"
+    },
+    {
+      "word": "prefer",
+      "pos": "v.",
+      "kk": "[prɪˈfɝ]",
+      "zh": "比較喜歡；偏好",
+      "quote": "Yes, we do. What type of room would you prefer?",
+      "time": 30.48,
+      "example": "I prefer a quiet room away from the elevator."
+    },
+    {
+      "word": "include",
+      "pos": "v.",
+      "kk": "[ɪnˈklud]",
+      "zh": "包含",
+      "quote": "Is breakfast included?",
+      "time": 105.84,
+      "example": "Does the price include tax and service?"
+    },
+    {
+      "word": "make a reservation",
+      "pos": "phr.",
+      "kk": "[mek ə ˌrɛzɚˈveʃən]",
+      "zh": "預訂；訂位",
+      "quote": "I'd like to make a reservation for two nights.",
+      "time": 140.56,
+      "example": "We should make a reservation at the restaurant before Friday."
+    },
+    {
+      "word": "under the name",
+      "pos": "phr.",
+      "kk": "[ˈʌndɚ ðə nem]",
+      "zh": "以……的名字（登記）",
+      "quote": "Yes, it's under the name Emily.",
+      "time": 180.32,
+      "example": "The table is booked under the name Chen."
+    },
+    {
+      "word": "satisfied",
+      "pos": "adj.",
+      "kk": "[ˈsætɪsˌfaɪd]",
+      "zh": "滿意的",
+      "quote": "I'm not satisfied with my room.",
+      "time": 281.44,
+      "example": "Most guests were satisfied with the friendly service."
+    },
+    {
+      "word": "extra charge",
+      "pos": "n. phr.",
+      "kk": "[ˈɛkstrə tʃɑrdʒ]",
+      "zh": "額外費用",
+      "quote": "Yes, but there will be an extra charge for the upgrade.",
+      "time": 336.56,
+      "example": "There is an extra charge for using the parking lot."
+    },
+    {
+      "word": "upgrade",
+      "pos": "n. / v.",
+      "kk": "[ˈʌpˌgred]",
+      "zh": "升級",
+      "quote": "How much is the upgrade?",
+      "time": 363.2,
+      "example": "The airline offered me a free upgrade to business class."
+    },
+    {
+      "word": "maintenance",
+      "pos": "n.",
+      "kk": "[ˈmentənəns]",
+      "zh": "維修（人員）；保養",
+      "quote": "We'll send maintenance right away.",
+      "time": 467.92,
+      "example": "Please call maintenance if the light in the bathroom breaks."
+    },
+    {
+      "word": "right away",
+      "pos": "phr.",
+      "kk": "[raɪt əˈwe]",
+      "zh": "立刻；馬上",
+      "quote": "We'll fix it right away.",
+      "time": 590.56,
+      "example": "I'll answer your email right away."
+    },
+    {
+      "word": "complimentary",
+      "pos": "adj.",
+      "kk": "[ˌkɑmpləˈmɛntərɪ]",
+      "zh": "免費贈送的",
+      "quote": "Yes, it's complimentary.",
+      "time": 502.08,
+      "example": "Guests can enjoy complimentary coffee in the lobby."
+    },
+    {
+      "word": "in advance",
+      "pos": "phr.",
+      "kk": "[ɪn ədˈvæns]",
+      "zh": "事先；提前",
+      "quote": "Yes, please book in advance.",
+      "time": 728.8,
+      "example": "It's cheaper to buy concert tickets in advance."
+    },
+    {
+      "word": "arrange",
+      "pos": "v.",
+      "kk": "[əˈrendʒ]",
+      "zh": "安排",
+      "quote": "Sure, we'll arrange that for you.",
+      "time": 807.04,
+      "example": "The hotel can arrange a tour of the old town."
+    },
+    {
+      "word": "fill out",
+      "pos": "phr. v.",
+      "kk": "[fɪl aʊt]",
+      "zh": "填寫（表格）",
+      "quote": "Yes. Just fill out the laundry form in your room.",
+      "time": 876.56,
+      "example": "Please fill out this form before you see the doctor."
+    },
+    {
+      "word": "extend",
+      "pos": "v.",
+      "kk": "[ɪkˈstɛnd]",
+      "zh": "延長",
+      "quote": "Can I extend my stay for one more night?",
+      "time": 935.2,
+      "example": "She decided to extend her visa for another month."
+    }
+  ],
+  "shadowing": [
+    {
+      "text": "Do you have any rooms available?",
+      "start": 15.52,
+      "end": 18.88
+    },
+    {
+      "text": "Yes, we do. What type of room would you prefer?",
+      "start": 30.48,
+      "end": 35.44
+    },
+    {
+      "text": "I'd like to make a reservation for two nights.",
+      "start": 140.56,
+      "end": 144.96
+    },
+    {
+      "text": "Yes, it's under the name Emily.",
+      "start": 180.32,
+      "end": 184.72
+    },
+    {
+      "text": "I'm not satisfied with my room.",
+      "start": 281.44,
+      "end": 284.88
+    },
+    {
+      "text": "Yes, but there will be an extra charge for the upgrade.",
+      "start": 336.56,
+      "end": 342.24
+    },
+    {
+      "text": "We'll send maintenance right away.",
+      "start": 467.92,
+      "end": 471.28
+    },
+    {
+      "text": "Yes, it's complimentary.",
+      "start": 502.08,
+      "end": 505.6
+    },
+    {
+      "text": "Yes, please book in advance.",
+      "start": 728.8,
+      "end": 733.2
+    },
+    {
+      "text": "Can I extend my stay for one more night?",
+      "start": 935.2,
+      "end": 939.12
+    }
+  ],
+  "mcq": [
+    {
+      "word": "available",
+      "q": "\"Do you have any rooms available?\" 中的 available 是什麼意思？",
+      "options": [
+        "可用的；有空的",
+        "昂貴的",
+        "乾淨的",
+        "已預訂的"
+      ],
+      "answer": 0,
+      "explain": "[0:15] 房客詢問是否還有「可以入住的」房間，available 表示可用、有空。「已預訂的」意思正好相反（booked）；昂貴、乾淨都與此字無關。"
+    },
+    {
+      "word": "prefer",
+      "q": "\"What type of room would you prefer?\" 中的 prefer 意思最接近？",
+      "options": [
+        "付款",
+        "比較喜歡",
+        "打掃",
+        "取消"
+      ],
+      "answer": 1,
+      "explain": "[0:30] 櫃台問房客「偏好」哪種房型，prefer = 比較喜歡。付款是 pay，打掃是 clean，取消是 cancel。"
+    },
+    {
+      "word": "include",
+      "q": "\"Is breakfast included?\" 是在問什麼？",
+      "options": [
+        "早餐幾點開始",
+        "早餐在哪裡吃",
+        "早餐是否包含在房價內",
+        "早餐是否好吃"
+      ],
+      "answer": 2,
+      "explain": "[1:45] include 表示「包含」，此句詢問房價是否含早餐。其他選項分別是時間、地點、口味，與 included 無關。"
+    },
+    {
+      "word": "make a reservation",
+      "q": "\"I'd like to make a reservation\" 的意思是？",
+      "options": [
+        "我想退房",
+        "我想抱怨",
+        "我想付帳",
+        "我想預訂"
+      ],
+      "answer": 3,
+      "explain": "[2:20] make a reservation = 預訂。退房是 check out，付帳是 pay the bill，抱怨是 complain。"
+    },
+    {
+      "word": "satisfied",
+      "q": "\"I'm not satisfied with my room.\" 說話者的感受是？",
+      "options": [
+        "不滿意",
+        "很興奮",
+        "很疲倦",
+        "很驚訝"
+      ],
+      "answer": 0,
+      "explain": "[4:41] satisfied 是「滿意的」，加上 not 表示不滿意。興奮是 excited，疲倦是 tired，驚訝是 surprised。"
+    },
+    {
+      "word": "extra charge",
+      "q": "\"There will be an extra charge for the upgrade.\" 中 extra charge 指？",
+      "options": [
+        "免費服務",
+        "額外費用",
+        "折扣",
+        "押金退還"
+      ],
+      "answer": 1,
+      "explain": "[5:36] extra charge = 額外收費，升級房間需要多付錢。免費是 free/complimentary，折扣是 discount，與題意相反。"
+    },
+    {
+      "word": "maintenance",
+      "q": "\"We'll send maintenance right away.\" 中 maintenance 指的是？",
+      "options": [
+        "客房服務人員",
+        "櫃台經理",
+        "維修人員",
+        "保全人員"
+      ],
+      "answer": 2,
+      "explain": "[7:47] 冷氣壞了，飯店派 maintenance（維修人員）處理。客房服務是 room service，經理是 manager，保全是 security。"
+    },
+    {
+      "word": "complimentary",
+      "q": "\"Yes, it's complimentary.\" 表示 Wi-Fi 是？",
+      "options": [
+        "需要付費的",
+        "速度很快的",
+        "暫停服務的",
+        "免費提供的"
+      ],
+      "answer": 3,
+      "explain": "[8:22] complimentary 在飯店情境中指「免費贈送的」。容易和 compliment（稱讚）混淆；它並非指付費、速度或暫停。"
+    },
+    {
+      "word": "in advance",
+      "q": "\"Please book in advance.\" 中 in advance 意思是？",
+      "options": [
+        "事先、提前",
+        "當天",
+        "之後再說",
+        "在現場"
+      ],
+      "answer": 0,
+      "explain": "[12:08] in advance = 事先、提前，水療服務需要提早預約。當天、之後、現場都與「提前」意思不符。"
+    },
+    {
+      "word": "extend",
+      "q": "\"Can I extend my stay for one more night?\" 中 extend 的意思是？",
+      "options": [
+        "縮短",
+        "延長",
+        "取消",
+        "更換"
+      ],
+      "answer": 1,
+      "explain": "[15:35] extend = 延長，房客想多住一晚。縮短是 shorten，取消是 cancel，更換是 change。"
+    }
+  ],
+  "cloze": [
+    {
+      "sentence": "Do you have any rooms ______?",
+      "answer": "available",
+      "hint": "a…（可用的；有空的）",
+      "explain": "詢問是否有空房，用形容詞 available 放在名詞後修飾 rooms。"
+    },
+    {
+      "sentence": "What type of room would you ______?",
+      "answer": "prefer",
+      "hint": "p…（比較喜歡）",
+      "explain": "would you prefer 是禮貌詢問對方偏好的句型。"
+    },
+    {
+      "sentence": "Is breakfast ______ in the price?",
+      "answer": "included",
+      "hint": "i…（包含）",
+      "explain": "被動語態 be included 表示「被包含在內」。"
+    },
+    {
+      "sentence": "Yes, it's ______ the name Emily.",
+      "answer": "under",
+      "hint": "u…（以……的名字）",
+      "explain": "under the name 是表示預訂登記人名字的固定說法。"
+    },
+    {
+      "sentence": "I'm not ______ with my room because it is too small.",
+      "answer": "satisfied",
+      "hint": "s…（滿意的）",
+      "explain": "be satisfied with 表示「對……滿意」。"
+    },
+    {
+      "sentence": "There will be an extra charge for the ______.",
+      "answer": "upgrade",
+      "hint": "u…（升級）",
+      "explain": "換到有景觀的房間屬於升級，名詞 upgrade。"
+    },
+    {
+      "sentence": "The air conditioner is broken, so we'll send ______ right away.",
+      "answer": "maintenance",
+      "hint": "m…（維修人員）",
+      "explain": "東西壞了要派 maintenance（維修人員）來處理。"
+    },
+    {
+      "sentence": "The Wi-Fi is ______, so you don't need to pay for it.",
+      "answer": "complimentary",
+      "hint": "c…（免費贈送的）",
+      "explain": "complimentary 表示免費提供，與後半句「不用付錢」呼應。"
+    },
+    {
+      "sentence": "Sure, we'll ______ a wake-up call for you.",
+      "answer": "arrange",
+      "hint": "a…（安排）",
+      "explain": "arrange 表示安排服務，影片中用於叫醒服務和叫計程車。"
+    },
+    {
+      "sentence": "Just ______ out the laundry form in your room.",
+      "answer": "fill",
+      "hint": "f…（填寫）",
+      "explain": "fill out a form 是「填寫表格」的固定片語。"
+    }
+  ],
+  "translate": [
+    {
+      "zh": "你們今晚還有空房嗎？",
+      "reference": "Do you have any rooms available tonight?",
+      "keywords": [
+        "available"
+      ]
+    },
+    {
+      "zh": "我想預訂三個晚上的房間。",
+      "reference": "I'd like to make a reservation for three nights.",
+      "keywords": [
+        "make a reservation"
+      ]
+    },
+    {
+      "zh": "房價有包含早餐嗎？",
+      "reference": "Is breakfast included in the room rate?",
+      "keywords": [
+        "include"
+      ]
+    },
+    {
+      "zh": "訂房是用王先生的名字登記的。",
+      "reference": "The booking is under the name Wang.",
+      "keywords": [
+        "under the name"
+      ]
+    },
+    {
+      "zh": "我對房間的噪音不太滿意。",
+      "reference": "I'm not very satisfied with the noise in my room.",
+      "keywords": [
+        "satisfied"
+      ]
+    },
+    {
+      "zh": "升級到海景房需要額外收費嗎？",
+      "reference": "Is there an extra charge to upgrade to a room with a sea view?",
+      "keywords": [
+        "extra charge",
+        "upgrade"
+      ]
+    },
+    {
+      "zh": "浴室的燈壞了，請馬上派維修人員來。",
+      "reference": "The bathroom light is broken. Please send maintenance right away.",
+      "keywords": [
+        "maintenance",
+        "right away"
+      ]
+    },
+    {
+      "zh": "飯店大廳提供免費的咖啡。",
+      "reference": "The hotel offers complimentary coffee in the lobby.",
+      "keywords": [
+        "complimentary"
+      ]
+    },
+    {
+      "zh": "如果你想用水療服務，請提前預約。",
+      "reference": "If you want to use the spa, please book in advance.",
+      "keywords": [
+        "in advance"
+      ]
+    },
+    {
+      "zh": "我可以把住宿再延長兩個晚上嗎？",
+      "reference": "Can I extend my stay for two more nights?",
+      "keywords": [
+        "extend"
+      ]
+    }
+  ]
+}

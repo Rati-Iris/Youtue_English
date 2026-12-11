@@ -19,6 +19,12 @@ description: Turn a YouTube video into an English study session — get the tran
 2. 抓不到（常見：YouTube 頁面不含字幕、需要登入、網路被擋）時，**不要猜內容、不要只靠標題或描述編造**。直接請使用者貼逐字稿，並附上取得方法：
    > 在 YouTube 影片下方描述欄點「...更多」→「顯示轉錄稿」，把全文複製貼上即可（時間戳記可保留）。
 3. 若環境有 bash 且可連 YouTube（例如 Claude Code），可改用 `youtube-transcript-api` 或 `yt-dlp --write-auto-subs --skip-download` 取得字幕。
+   - 若影片**關閉字幕**（`TranscriptsDisabled`、`yt-dlp --list-subs` 沒有任何字幕），不用請使用者貼逐字稿，直接用語音辨識：
+     1. `yt-dlp -f "bestaudio[ext=m4a]/bestaudio" -o audio.%(ext)s <url>` 下載音訊（不需 ffmpeg）。
+     2. 用 `faster-whisper`（模型 `small.en`、`word_timestamps=True`、`vad_filter=True`）辨識，取得每個字的時間。若 `transcribe(path)` 因 PyAV 版本報 `open() got an unexpected keyword argument 'metadata_errors'`，改用 `av` 自行解碼成 16 kHz mono float32 陣列再傳入。
+     2a. 辨識過程中，每段寫入 `transcripts/<videoId>.progress.json`：`{"done": 已辨識秒數, "total": 影片秒數, "eta": 剩餘秒數}`（先寫 `.tmp` 再 rename）。網頁會顯示進度並在完成後自動載入字幕；完成後**先**寫好正式字幕檔、**再**刪除進度檔。
+     3. 依 `.?!` 把字併成句子，存成 `transcripts/<videoId>.json`：`{"videoId", "title", "source", "lines": [{"text", "start", "duration"}]}`，`duration` 取到下一句 `start`，`source` 註明「transcribed by faster-whisper small.en」。
+     4. 告知使用者文字來自語音辨識、可能有少量錯字；之後步驟照常進行。
 4. 影片不是英文、或字幕品質太差（大量錯字、無標點）時，先告知使用者再繼續。
 
 ## Step 2：整理英文文章

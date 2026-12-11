@@ -503,6 +503,14 @@ class Handler(SimpleHTTPRequestHandler):
             vid = urllib.parse.parse_qs(parsed.query).get("v", [""])[0]
             if not VIDEO_ID_RE.match(vid):
                 return self.send_json(400, {"error": "Invalid video id"})
+            # speech recognition (Whisper) still running for this video: report its progress
+            progress_file = os.path.join(CACHE_DIR, f"{vid}.progress.json")
+            if not os.path.exists(os.path.join(CACHE_DIR, f"{vid}.json")) and os.path.exists(progress_file):
+                try:
+                    with open(progress_file, encoding="utf-8") as f:
+                        return self.send_json(200, {"pending": True, **json.load(f)})
+                except (OSError, ValueError):
+                    return self.send_json(200, {"pending": True})
             try:
                 return self.send_json(200, fetch_transcript(vid))
             except Exception as e:
