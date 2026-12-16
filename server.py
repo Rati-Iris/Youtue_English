@@ -399,14 +399,21 @@ def build_pdf(d):
     from reportlab.lib.units import mm
     from reportlab.pdfbase import pdfmetrics
     from reportlab.pdfbase.cidfonts import UnicodeCIDFont
+    from reportlab.pdfbase.ttfonts import TTFont
     from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
-    cjk_font = "MSung-Light"  # built-in Traditional Chinese CID font, no embedding needed
+    # Embed Microsoft JhengHei: reportlab pairs the non-embedded MSung-Light (CNS1) with a
+    # Simplified Chinese encoding (UniGB), so some PDF viewers show the wrong characters.
+    cjk_font = "MSJhengHei"
     if cjk_font not in pdfmetrics.getRegisteredFontNames():
-        pdfmetrics.registerFont(UnicodeCIDFont(cjk_font))
+        try:
+            pdfmetrics.registerFont(TTFont(cjk_font, os.path.join(os.environ.get("WINDIR", r"C:\Windows"), "Fonts", "msjh.ttc")))
+        except Exception:  # font not installed
+            cjk_font = "MSung-Light"
+            pdfmetrics.registerFont(UnicodeCIDFont(cjk_font))
 
     def rich(s):
-        # English stays in Helvetica; CJK runs switch to the CID font.
+        # English stays in Helvetica; CJK runs switch to the CJK font.
         return CJK_RE.sub(lambda m: f'<font name="{cjk_font}">{m.group(1)}</font>', escape(str(s or "")))
 
     accent = colors.HexColor("#2453c9")
