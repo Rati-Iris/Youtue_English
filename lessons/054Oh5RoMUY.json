@@ -1,0 +1,461 @@
+{
+  "videoId": "054Oh5RoMUY",
+  "title": "US immigration agent charged with murder over Alex Pretti shooting | BBC News",
+  "level": "B1–B2",
+  "article": "Prosecutors in Minnesota have charged a US Border Patrol agent with murder over the death of Alex Pretti. Pretti was a nurse and an American citizen. He was killed in Minneapolis in January, during a large immigration crackdown in the city. The agent faces two counts of second-degree murder: one intentional, and one unintentional while committing a felony. Each charge can carry a sentence of 40 years in prison.\n\nWhat is striking about the charging document is how detailed it is. It describes the events of January 24th second by second. According to prosecutors, ten shots were fired in five seconds. When the first shot was fired, Pretti was already on his knees, facing the ground, with his phone in one hand and his glasses in the other. Two officers were holding him down, and he had already been disarmed. Prosecutors say the agent shot him in the back at close range and then fired seven more times. The agent told investigators that he saw Pretti reaching for his waistband, but he also admitted that he did not see Pretti's hands or his gun.\n\nThe situation at the time was very tense. Just over two weeks earlier, ICE agents had shot dead another American, Renee Good, a 37-year-old mother, in her car. The Trump administration said the agents were being attacked. However, videos filmed by people nearby in both cases appear to contradict this claim.\n\nPretti's parents called their path to justice painful and cruel, and said the new evidence confirmed what they had believed since January. A nationwide warrant has been issued for the 44-year-old agent from Texas, but he is not in custody. The family also accused the federal government of blocking justice to protect another officer, and that investigation is still going on.",
+  "summary_zh": [
+    "明尼蘇達州檢方以謀殺罪起訴一名美國邊境巡邏隊探員，指控他在一月的移民掃蕩行動中射殺護士兼美國公民 Alex Pretti。",
+    "起訴文件極為詳細：五秒內開了十槍，第一槍開出時，Pretti 已跪地、被兩名警員壓制且已被繳械，探員卻從近距離朝他背部開槍。",
+    "該探員聲稱看到 Pretti 伸手摸腰間，但也承認沒看到他的手或槍；他面臨兩項二級謀殺罪，每項最高可判四十年。",
+    "當時氣氛緊張，兩週前另一名美國人 Renee Good 也遭 ICE 探員射殺；旁觀者拍下的影片都與川普政府「探員遭攻擊」的說法相矛盾。",
+    "全國通緝令已發出，但探員尚未落網；家屬並指控聯邦政府妨礙司法以包庇另一名警員，相關調查仍在進行中。"
+  ],
+  "vocab": [
+    {
+      "word": "charge (sb with sth)",
+      "pos": "v.",
+      "kk": "[tʃɑrdʒ]",
+      "zh": "控告、起訴（某人某罪）",
+      "quote": "Minnesota prosecutors have charged a US immigration agent with murder over the killing of Alex Pretti in Minneapolis earlier this year.",
+      "time": 0.16,
+      "example": "The driver was charged with dangerous driving after the accident."
+    },
+    {
+      "word": "crackdown",
+      "pos": "n.",
+      "kk": "[ˋkrækˌdaʊn]",
+      "zh": "取締、掃蕩、嚴厲打擊",
+      "quote": "Pretti was a nurse and a US citizen who was killed during an immigration crackdown in the city.",
+      "time": 7.2,
+      "example": "The city announced a crackdown on illegal parking."
+    },
+    {
+      "word": "felony",
+      "pos": "n.",
+      "kk": "[ˋfɛlənɪ]",
+      "zh": "重罪",
+      "quote": "Court documents show the border patrol agent has been charged with one count of second-degree intentional murder and one count of unintentional murder while committing a felony.",
+      "time": 12.16,
+      "example": "Robbery is considered a felony in most countries."
+    },
+    {
+      "word": "striking",
+      "pos": "adj.",
+      "kk": "[ˋstraɪkɪŋ]",
+      "zh": "引人注目的、顯著的",
+      "quote": "And what's striking about this charging document is the level of detail.",
+      "time": 32.88,
+      "example": "What's striking about her paintings is the use of bright colors."
+    },
+    {
+      "word": "restrain",
+      "pos": "v.",
+      "kk": "[rɪˋstren]",
+      "zh": "制伏、壓制；克制",
+      "quote": "By the time the first shot was fired, Alex Pretti was already on his knees facing the ground... two officers restraining him and crucially he was disarmed.",
+      "time": 42.32,
+      "example": "Security guards had to restrain the angry fan."
+    },
+    {
+      "word": "at close range",
+      "pos": "idiom",
+      "kk": "[æt klos rendʒ]",
+      "zh": "近距離地",
+      "quote": "Prosecutors say that border patrol agent shot him in the back at close range before then shooting him again seven more times.",
+      "time": 61.84,
+      "example": "The photographer took pictures of the lion at close range."
+    },
+    {
+      "word": "acknowledge",
+      "pos": "v.",
+      "kk": "[əkˋnɑlɪdʒ]",
+      "zh": "承認",
+      "quote": "He saw Pretti reaching to his waistband, that he was a threat, but he also acknowledged that he didn't see his hands or his gun.",
+      "time": 70.32,
+      "example": "The company acknowledged that it had made a mistake."
+    },
+    {
+      "word": "explosive",
+      "pos": "adj.",
+      "kk": "[ɪkˋsplosɪv]",
+      "zh": "（情勢）一觸即發的、極度緊張的",
+      "quote": "Remember that at that time the atmosphere was completely explosive.",
+      "time": 95.12,
+      "example": "The meeting became explosive when the topic of pay came up."
+    },
+    {
+      "word": "bystander",
+      "pos": "n.",
+      "kk": "[ˋbaɪˌstændɚ]",
+      "zh": "旁觀者、路人",
+      "quote": "What's interesting is that footage that was filmed by bystanders in both cases...",
+      "time": 123.84,
+      "example": "A bystander called the police when the fight started."
+    },
+    {
+      "word": "contradict",
+      "pos": "v.",
+      "kk": "[ˌkɑntrəˋdɪkt]",
+      "zh": "與……相矛盾、反駁",
+      "quote": "Footage that was filmed by bystanders in both cases both contradict directly what the Trump administration has said about these agents being attacked.",
+      "time": 123.84,
+      "example": "His actions contradict everything he says in public."
+    },
+    {
+      "word": "warrant",
+      "pos": "n.",
+      "kk": "[ˋwɔrənt]",
+      "zh": "（逮捕、搜查）令狀",
+      "quote": "A nationwide warrant has been issued against him.",
+      "time": 162.56,
+      "example": "The police need a warrant to search the house."
+    },
+    {
+      "word": "turn oneself in",
+      "pos": "phr. v.",
+      "kk": "[tɝn wʌnˋsɛlf ɪn]",
+      "zh": "自首、投案",
+      "quote": "He is not in custody and it's unclear whether he'll turn himself in.",
+      "time": 168.96,
+      "example": "The suspect turned himself in to the police the next morning."
+    },
+    {
+      "word": "extradition",
+      "pos": "n.",
+      "kk": "[ˌɛkstrəˋdɪʃən]",
+      "zh": "引渡",
+      "quote": "If he's arrested outside Minnesota, he'll face extradition proceedings to bring him back to the state.",
+      "time": 173.92,
+      "example": "The two countries signed an extradition agreement."
+    },
+    {
+      "word": "obstruct justice",
+      "pos": "phr.",
+      "kk": "[əbˋstrʌkt ˋdʒʌstɪs]",
+      "zh": "妨礙司法",
+      "quote": "They accused the federal government of obstructing justice to shield another officer who was there that morning.",
+      "time": 180.96,
+      "example": "Destroying evidence is a way of obstructing justice."
+    },
+    {
+      "word": "probe",
+      "pos": "n.",
+      "kk": "[prob]",
+      "zh": "（正式）調查",
+      "quote": "That is still under investigation with no more details about what exactly is happening in that probe.",
+      "time": 190.88,
+      "example": "The government has launched a probe into the bank's activities."
+    }
+  ],
+  "shadowing": [
+    {
+      "text": "Minnesota prosecutors have charged a US immigration agent with murder over the killing of Alex Pretti in Minneapolis earlier this year.",
+      "start": 0.16,
+      "end": 9.84
+    },
+    {
+      "text": "Pretti was a nurse and a US citizen who was killed during an immigration crackdown in the city.",
+      "start": 7.2,
+      "end": 14.8
+    },
+    {
+      "text": "And what's striking about this charging document is the level of detail.",
+      "start": 32.88,
+      "end": 39.6
+    },
+    {
+      "text": "Prosecutors say that the border patrol agent shot him in the back at close range before then shooting him again seven more times.",
+      "start": 61.84,
+      "end": 73.28
+    },
+    {
+      "text": "What's interesting is that footage that was filmed by bystanders in both cases both contradict directly what the Trump administration has said about these agents being attacked.",
+      "start": 123.84,
+      "end": 141.2
+    },
+    {
+      "text": "Well, today we heard from Alex Pretti's family, from his parents, and they described their path to justice as torturous and cruel.",
+      "start": 138.56,
+      "end": 147.76
+    },
+    {
+      "text": "A nationwide warrant has been issued against him.",
+      "start": 162.56,
+      "end": 168.96
+    },
+    {
+      "text": "He is not in custody and it's unclear whether he'll turn himself in.",
+      "start": 168.96,
+      "end": 176.48
+    },
+    {
+      "text": "If he's arrested outside Minnesota, he'll face extradition proceedings to bring him back to the state.",
+      "start": 173.92,
+      "end": 183.36
+    },
+    {
+      "text": "They accused the federal government of obstructing justice to shield another officer who was there that morning.",
+      "start": 180.96,
+      "end": 192.8
+    }
+  ],
+  "mcq": [
+    {
+      "word": "charge (sb with sth)",
+      "q": "In \"prosecutors have charged a US immigration agent with murder\", what does \"charged\" mean?",
+      "options": [
+        "收費",
+        "控告、起訴",
+        "充電",
+        "負責管理"
+      ],
+      "answer": 1,
+      "explain": "[0:00] 檢方「charge someone with + 罪名」表示正式起訴某人。charge 也有「收費」「充電」「負責（in charge of）」的意思，但在法律語境中是「起訴」。"
+    },
+    {
+      "word": "crackdown",
+      "q": "\"An immigration crackdown\" is best described as:",
+      "options": [
+        "移民政策的放寬",
+        "移民人數的下降",
+        "對移民問題的嚴厲取締行動",
+        "移民局大樓倒塌"
+      ],
+      "answer": 2,
+      "explain": "[0:07] crackdown 指政府對某種行為的嚴厲打擊、掃蕩。它不是「放寬」或「下降」，也與字面上的 crack（裂開）+ down（倒下）無關。"
+    },
+    {
+      "word": "felony",
+      "q": "What is a \"felony\"?",
+      "options": [
+        "重罪",
+        "輕微違規",
+        "民事糾紛",
+        "罰單"
+      ],
+      "answer": 0,
+      "explain": "[0:12] felony 是重罪，例如謀殺、搶劫；輕微違規通常稱 misdemeanor，民事糾紛和罰單都不是 felony。"
+    },
+    {
+      "word": "striking",
+      "q": "\"What's striking about this charging document is the level of detail.\" Here \"striking\" means:",
+      "options": [
+        "正在罷工的",
+        "打人的",
+        "令人困惑的",
+        "引人注目的"
+      ],
+      "answer": 3,
+      "explain": "[0:32] striking 作形容詞時表示「顯著、引人注目」。雖然 strike 有「罷工」「打擊」之意，但這裡是說文件的細節程度令人印象深刻。"
+    },
+    {
+      "word": "restrain",
+      "q": "If two officers were \"restraining\" Pretti, they were:",
+      "options": [
+        "保護他",
+        "制伏、壓制住他",
+        "與他交談",
+        "幫他站起來"
+      ],
+      "answer": 1,
+      "explain": "[0:42] restrain 意為用力量控制、壓制某人使其無法行動。影片中他已跪地被壓制，並非被保護或扶起。"
+    },
+    {
+      "word": "at close range",
+      "q": "\"Shot him in the back at close range\" means the shot was fired:",
+      "options": [
+        "從很遠的地方",
+        "在高處",
+        "從很近的距離",
+        "在一段範圍內隨機地"
+      ],
+      "answer": 2,
+      "explain": "[1:01] at close range 是「近距離」。相反說法是 at long range（遠距離）。range 雖有「範圍」之意，但這是固定片語。"
+    },
+    {
+      "word": "acknowledge",
+      "q": "\"He also acknowledged that he didn't see his hands or his gun.\" \"Acknowledged\" is closest to:",
+      "options": [
+        "admitted",
+        "denied",
+        "forgot",
+        "complained"
+      ],
+      "answer": 0,
+      "explain": "[1:10] acknowledge 表示承認某事屬實，等於 admit。denied 是否認，正好相反；forgot（忘記）和 complained（抱怨）意思不符。"
+    },
+    {
+      "word": "explosive",
+      "q": "\"The atmosphere was completely explosive\" means the situation was:",
+      "options": [
+        "很熱鬧歡樂",
+        "有炸彈爆炸",
+        "很安靜",
+        "極度緊張、一觸即發"
+      ],
+      "answer": 3,
+      "explain": "[1:35] explosive 在此是比喻用法，形容情勢緊繃、隨時可能爆發衝突，並非真的發生爆炸。影片提到兩週前另一名美國人遭射殺，因此氣氛緊張。"
+    },
+    {
+      "word": "contradict",
+      "q": "If video footage \"contradicts\" what the government said, the footage:",
+      "options": [
+        "證實了政府的說法",
+        "與政府的說法相矛盾",
+        "重複政府的說法",
+        "補充政府的說法"
+      ],
+      "answer": 1,
+      "explain": "[2:03] contradict 指與某說法相反、互相矛盾。旁觀者的影片顯示的情況與政府「探員遭攻擊」的說法不符，而不是證實或補充。"
+    },
+    {
+      "word": "turn oneself in",
+      "q": "\"It's unclear whether he'll turn himself in.\" This means it's unclear whether he will:",
+      "options": [
+        "改變主意",
+        "轉身離開",
+        "主動向警方自首",
+        "回家"
+      ],
+      "answer": 2,
+      "explain": "[2:48] turn oneself in 是「自首、投案」。不要與 turn around（轉身）或 change one's mind（改變主意）混淆。"
+    }
+  ],
+  "cloze": [
+    {
+      "sentence": "Prosecutors have ______ a border patrol agent with murder.",
+      "answer": "charged",
+      "hint": "c…（起訴）",
+      "explain": "charge someone with + 罪名，表示「以某罪起訴某人」，此處用現在完成式 have charged。"
+    },
+    {
+      "sentence": "Pretti was killed during an immigration ______ in Minneapolis.",
+      "answer": "crackdown",
+      "hint": "c…（取締、掃蕩）",
+      "explain": "an immigration crackdown 指針對移民的嚴厲取締行動。"
+    },
+    {
+      "sentence": "He was also charged with unintentional murder while committing a ______.",
+      "answer": "felony",
+      "hint": "f…（重罪）",
+      "explain": "committing a felony 意為「犯下重罪」，是法律常見搭配。"
+    },
+    {
+      "sentence": "What is ______ about the document is how detailed it is.",
+      "answer": "striking",
+      "hint": "s…（引人注目的）",
+      "explain": "What's striking about... 是常用句型，表示「……令人注目的地方是」。"
+    },
+    {
+      "sentence": "Two officers were ______ him when the first shot was fired.",
+      "answer": "restraining",
+      "hint": "r…（壓制）",
+      "explain": "過去進行式 were restraining，表示開槍當時兩名警員正在壓制他。"
+    },
+    {
+      "sentence": "The agent shot him in the back at close ______.",
+      "answer": "range",
+      "hint": "r…（距離、範圍）",
+      "explain": "at close range 為固定片語，意為「近距離」。"
+    },
+    {
+      "sentence": "The agent ______ that he did not see Pretti's hands or gun.",
+      "answer": "acknowledged",
+      "hint": "a…（承認）",
+      "explain": "acknowledge that + 子句，表示承認某事；此處用過去式。"
+    },
+    {
+      "sentence": "Videos filmed by ______ appear to contradict the government's claim.",
+      "answer": "bystanders",
+      "hint": "b…（旁觀者）",
+      "explain": "bystander 是在場但未參與的人，這裡用複數 bystanders。"
+    },
+    {
+      "sentence": "A nationwide ______ has been issued for the agent's arrest.",
+      "answer": "warrant",
+      "hint": "w…（令狀）",
+      "explain": "issue a warrant 是「發出（逮捕）令」的固定搭配。"
+    },
+    {
+      "sentence": "If he is arrested in another state, he will face ______ proceedings.",
+      "answer": "extradition",
+      "hint": "e…（引渡）",
+      "explain": "extradition proceedings 指引渡程序，把嫌犯送回審判地。"
+    }
+  ],
+  "translate": [
+    {
+      "zh": "檢方以謀殺罪起訴了那名男子。",
+      "reference": "Prosecutors charged the man with murder.",
+      "keywords": [
+        "charge",
+        "prosecutor"
+      ]
+    },
+    {
+      "zh": "警方宣布將嚴厲取締酒駕。",
+      "reference": "The police announced a crackdown on drunk driving.",
+      "keywords": [
+        "crackdown"
+      ]
+    },
+    {
+      "zh": "這份報告令人注目的是它的細節程度。",
+      "reference": "What's striking about this report is the level of detail.",
+      "keywords": [
+        "striking"
+      ]
+    },
+    {
+      "zh": "兩名警衛在門口制伏了那名男子。",
+      "reference": "Two guards restrained the man at the door.",
+      "keywords": [
+        "restrain"
+      ]
+    },
+    {
+      "zh": "他承認自己沒有看到任何武器。",
+      "reference": "He acknowledged that he didn't see any weapon.",
+      "keywords": [
+        "acknowledge"
+      ]
+    },
+    {
+      "zh": "選舉後的氣氛極度緊張，一觸即發。",
+      "reference": "The atmosphere after the election was completely explosive.",
+      "keywords": [
+        "explosive"
+      ]
+    },
+    {
+      "zh": "一名路人用手機拍下了整個事件。",
+      "reference": "A bystander filmed the whole incident on his phone.",
+      "keywords": [
+        "bystander"
+      ]
+    },
+    {
+      "zh": "新的證據與他的說法直接矛盾。",
+      "reference": "The new evidence directly contradicts his story.",
+      "keywords": [
+        "contradict"
+      ]
+    },
+    {
+      "zh": "嫌犯還沒被拘留，也不清楚他是否會自首。",
+      "reference": "The suspect is not in custody, and it's unclear whether he'll turn himself in.",
+      "keywords": [
+        "in custody",
+        "turn oneself in"
+      ]
+    },
+    {
+      "zh": "他們指控政府妨礙司法，以包庇另一名官員。",
+      "reference": "They accused the government of obstructing justice to shield another official.",
+      "keywords": [
+        "obstruct justice",
+        "shield"
+      ]
+    }
+  ]
+}
